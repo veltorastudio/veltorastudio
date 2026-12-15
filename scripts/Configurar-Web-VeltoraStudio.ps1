@@ -16,9 +16,9 @@ function Test-VeltoraPublicada([string]$Url, [string]$Release) {
 
 try {
     [Net.ServicePointManager]::SecurityProtocol = $veltoraOldTls -bor [Net.SecurityProtocolType]::Tls12
-    $veltoraUrl = 'https://frankyx1991.github.io/veltorastudio/'
-    $veltoraSettings = 'https://github.com/Frankyx1991/veltorastudio/settings/pages'
-    $veltoraArchive = 'https://github.com/Frankyx1991/veltorastudio/archive/refs/heads/main.zip'
+    $veltoraUrl = 'https://veltorastudio.github.io/veltorastudio/'
+    $veltoraSettings = 'https://github.com/veltorastudio/veltorastudio/settings/pages'
+    $veltoraArchive = 'https://github.com/veltorastudio/veltorastudio/archive/refs/heads/main.zip'
     $veltoraFolder = Join-Path $env:USERPROFILE ('VeltoraStudio-Web\' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '-' + [guid]::NewGuid().ToString('N').Substring(0,8))
     New-Item -ItemType Directory -Path $veltoraFolder -Force | Out-Null
     $veltoraZip = Join-Path $veltoraFolder 'VeltoraStudio-Web.zip'
@@ -33,7 +33,7 @@ try {
         throw 'No se encuentra la estructura completa de la web en el ZIP.'
     }
     $veltoraConfig = Get-Content -LiteralPath (Join-Path $veltoraSource.FullName 'data\studio.json') -Raw -Encoding UTF8 | ConvertFrom-Json
-    if ($veltoraConfig.repository -ne 'Frankyx1991/veltorastudio' -or $veltoraConfig.repository_id -ne 1434680925) {
+    if ($veltoraConfig.repository -ne 'veltorastudio/veltorastudio' -or $veltoraConfig.repository_id -ne 1434680925) {
         throw 'El archivo no corresponde al nuevo repositorio de Veltora Studio.'
     }
     Write-Host "Copia completa guardada en: $($veltoraSource.FullName)" -ForegroundColor Green
@@ -75,7 +75,7 @@ try {
         Write-Host 'app-ads.txt disponible en la raiz del dominio.' -ForegroundColor Green
     } catch {
         Write-Host "AdMob: no se ha confirmado el archivo en $veltoraRootAds" -ForegroundColor Yellow
-        Write-Host 'Publica este mismo repositorio en Cloudflare Pages con el constructor indicado en README.md.'
+        Write-Host 'Publica este mismo repositorio en Cloudflare Pages con el constructor indicado en docs/publicacion.md.'
     }
 } catch {
     Write-Host ('PROCESO DETENIDO: ' + $_.Exception.Message) -ForegroundColor Red

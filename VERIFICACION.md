@@ -1,6 +1,10 @@
 # Verificación — Veltora Studio Gamer
 
-26/10/2026. Repositorio de destino: Frankyx1991/veltorastudio, ID 1434680925. Fuente inicial: README en main, commit 2d19652a658d9cdbfd75eda1ef3835639026ab2d.
+La web oficial es https://veltorastudio.pages.dev/. El repositorio de la empresa es [veltorastudio/veltorastudio](https://github.com/veltorastudio/veltorastudio). Consulta la [guía de publicación](docs/publicacion.md) para obtener las direcciones actuales.
+
+## Registro histórico
+
+26/10/2026. Repositorio de destino: el repositorio original con ID 1434680925. Fuente inicial: README en main, commit 2d19652a658d9cdbfd75eda1ef3835639026ab2d.
 
 ## Implementación
 
@@ -19,17 +23,17 @@ EvoPuzzle figura en prueba cerrada y la sección de aplicaciones informa de que 
 
 ## Publicación y límites
 
-Al iniciar el trabajo, el nuevo repositorio contenía solo README y GitHub Pages devolvía 404. Tras subir el portal a main, la comprobación final del 26/10/2026 devuelve HTTP 200 en https://frankyx1991.github.io/veltorastudio/ y confirma el marcador gamer-20261026-1. La página pública se abre y se verifica visualmente en el navegador. No ha sido necesario completar el inicio de sesión del navegador para esta comprobación pública.
+Al iniciar el trabajo, el nuevo repositorio contenía solo README y GitHub Pages devolvía 404. Tras subir el portal a main, la comprobación final del 26/10/2026 devuelve HTTP 200 en la URL original de GitHub Pages y confirma el marcador gamer-20261026-1. La página pública se abre y se verifica visualmente en el navegador. No ha sido necesario completar el inicio de sesión del navegador para esta comprobación pública.
 
 El script scripts/Configurar-Web-VeltoraStudio.ps1 guarda una copia en el PC, comprueba la identidad del repositorio, abre Settings/Pages si hace falta y verifica el marcador del sitio. La elección inicial de main y / (root) se hace en la interfaz de GitHub. El script no modifica el juego ni requiere claves incrustadas.
 
-El archivo de AdMob en la raíz del dominio devuelve 404 tras eliminar el repositorio anterior. El nuevo proyecto contiene app-ads.txt en su propia ruta y los dos archivos mínimos de infrastructure/domain-root/ para restaurar la raíz. No se presenta el archivo de proyecto como sustituto de https://frankyx1991.github.io/app-ads.txt ni se afirma que AdMob esté verificado.
+El archivo de AdMob en la raíz del dominio devuelve 404 tras eliminar el repositorio anterior. El nuevo proyecto contiene app-ads.txt en su propia ruta y los dos archivos mínimos de infrastructure/domain-root/ para restaurar la raíz. No se presenta el archivo de proyecto como sustituto de la ruta original de `/app-ads.txt` en la raíz de GitHub Pages ni se afirma que AdMob esté verificado.
 
 No se modifica EvoPuzzle, no se exporta un AAB y no se prueba Android en esta tarea de web.
 
 ## Preparación de Cloudflare Pages — 26/10/2026
 
-Se mantiene exclusivamente Frankyx1991/veltorastudio. El usuario ha conectado ese repositorio en Cloudflare y ha llegado a la configuración de publicación; todavía no se ha observado un despliegue terminado.
+Se mantiene exclusivamente el repositorio original con ID 1434680925. El usuario ha conectado ese repositorio en Cloudflare y ha llegado a la configuración de publicación; todavía no se ha observado un despliegue terminado.
 
 Nuevo constructor: `python scripts/build_cloudflare.py`, salida `dist`, web prevista `https://veltorastudio.pages.dev/`. Genera el catálogo en la raíz, copia solo recursos públicos y selecciona la información de privacidad del proveedor. La configuración JSON y los HTML de GitHub Pages permanecen iguales al ejecutar su constructor habitual.
 
