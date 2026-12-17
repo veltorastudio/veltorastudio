@@ -257,5 +257,134 @@
     },
     "support_subject": "Asistencia EvoPuzzle",
     "theme": "Avatares"
+  },
+  {
+    "slug": "ordena-el-armario",
+    "name": "Ordena el Armario",
+    "category": "juegos",
+    "status": "Próximamente en Google Play",
+    "platform": "Android",
+    "genre": "Puzles",
+    "description": "Mueve camisetas, botas, relojes y gafas hasta que cada balda quede ordenada por color, por tipo o por símbolo, con los movimientos justos.",
+    "access_notice": "Estamos preparando la prueba en Google Play. Cuando empiece, en esta ficha encontrarás los enlaces para participar.",
+    "cover": "ordena-el-armario-portada.png",
+    "screenshots": [
+      {
+        "file": "ordena-el-armario-1.png",
+        "alt": "Nivel 3 de Ordena el Armario, con collares, sombreros y bolsos en cuatro baldas",
+        "caption": "Cada cosa en su balda"
+      },
+      {
+        "file": "ordena-el-armario-2.png",
+        "alt": "Nivel 24 de Ordena el Armario, con botas, camisetas, relojes, billetes y monedas",
+        "caption": "Por tipo o por color"
+      },
+      {
+        "file": "ordena-el-armario-3.png",
+        "alt": "Nivel 17 de Ordena el Armario, con un símbolo en cada objeto",
+        "caption": "Por símbolos"
+      },
+      {
+        "file": "ordena-el-armario-4.png",
+        "alt": "Nivel 40 de Ordena el Armario, con candados y tablones",
+        "caption": "Candados y tablones"
+      }
+    ],
+    "support_subject": "Soporte de Ordena el Armario",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 17 de diciembre de 2026. Aplicación Android: com.veltora.ordenaelarmario.",
+            "Aquí explicamos cómo se tratan los datos al jugar a Ordena el Armario (en inglés, Sort the Wardrobe) y al escribir a la asistencia."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Ordena el Armario es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo el progreso, las estrellas, las monedas, la partida en curso, los ajustes y si tienes Premium. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios que dan monedas.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Privacidad y anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es una compra opcional que quita los anuncios. La gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Si nos escribes, usamos tu dirección de correo y el contenido del mensaje para responderte. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Ordena el Armario está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
   }
 ]

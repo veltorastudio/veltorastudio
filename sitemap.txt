@@ -6,3 +6,5 @@ https://veltorastudio.github.io/veltorastudio/privacidad/
 https://veltorastudio.github.io/veltorastudio/juegos/evopuzzle/
 https://veltorastudio.github.io/veltorastudio/juegos/evopuzzle/cancelacion/
 https://veltorastudio.github.io/veltorastudio/juegos/evopuzzle/privacidad/
+https://veltorastudio.github.io/veltorastudio/juegos/ordena-el-armario/
+https://veltorastudio.github.io/veltorastudio/juegos/ordena-el-armario/privacidad/
