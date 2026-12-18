@@ -119,6 +119,9 @@ def validate():
         seen.add(key)
         if item.get('store_url'):
             assert is_https_url(item['store_url']), f'{key}: store_url debe usar HTTPS'
+        for step in item.get('test_steps', []):
+            assert all(step[field].strip() for field in ('title', 'text', 'label')), f'{key}: paso de prueba incompleto'
+            assert is_https_url(step['url']), f'{key}: los pasos de prueba deben usar HTTPS'
         documents = item.get('documents', {})
         assert documents.keys() <= POLICIES.keys(), 'Tipo de documento desconocido'
         assert policy_url(item, 'privacy'), f'Falta la política de privacidad de {key}'
@@ -178,6 +181,11 @@ def product(item):
         badge = item['status']
         product_tags = ''
         notice = item.get('store_notice', '')
+    elif item.get('test_steps'):
+        action = button('#probar', 'PARTICIPAR EN LA PRUEBA', True)
+        badge = f'{item["status"]} / {item["platform"]}'
+        product_tags = tags(item)
+        notice = item.get('access_notice', '')
     else:
         action = button(mail(item.get('test_subject', item['support_subject'])), 'SOLICITAR ACCESO A LAS PRUEBAS' if item.get('test_subject') else 'CONSULTAR DISPONIBILIDAD', True)
         badge = f'{item["status"]} / {item["platform"]}'
@@ -194,9 +202,11 @@ def product(item):
         feature_list = f'<ul class="feature-list">{features}</ul>' if features else ''
         gallery = f'<div class="gallery">{shots}</div>' if shots else ''
         experience = f'<section class="section" style="padding-top:0" aria-labelledby="experience-title"><h2 id="experience-title">{experience_title}</h2>{feature_list}{gallery}</section>'
+    steps = ''.join(f'<li><span>0{index+1} /</span><h3>{e(step["title"])}</h3><p>{e(step["text"])}</p><div class="actions">{button(step["url"], step["label"], True)}</div></li>' for index, step in enumerate(item.get('test_steps', [])))
+    steps_section = f'<section class="section" id="probar" style="padding-top:0" aria-labelledby="probar-title"><h2 id="probar-title">Cómo participar en la prueba</h2><ul class="feature-list">{steps}</ul></section>' if steps else ''
     faq_section = f'<div><h2>Antes de empezar</h2>{faq_html}</div>' if faq_html else ''
     body = crumb(item['name'], (item['category']+'/', item['category'].capitalize())) + f'''<div class="wrap">
-<section class="product-hero"><div><span class="badge">{e(badge)}</span><h1>{e(item['name'])}</h1>{tagline}<p class="lead">{e(item['description'])}</p>{product_tags}<div class="actions">{action}</div>{notice_html}</div><div class="product-visual"><img src="{BASE}assets/{e(item['cover'])}" width="675" height="1200" alt="Portada de {e(item['name'])}"></div></section>
+<section class="product-hero"><div><span class="badge">{e(badge)}</span><h1>{e(item['name'])}</h1>{tagline}<p class="lead">{e(item['description'])}</p>{product_tags}<div class="actions">{action}</div>{notice_html}</div><div class="product-visual"><img src="{BASE}assets/{e(item['cover'])}" width="675" height="1200" alt="Portada de {e(item['name'])}"></div></section>{steps_section}
 {experience}
 <section class="help-grid" id="soporte">{faq_section}<div><h2>Soporte y políticas</h2>{resource_list(item)}</div></section></div>'''
     return page(product_path(item) + 'index.html', item['name'], item['description'], body, item['category'])

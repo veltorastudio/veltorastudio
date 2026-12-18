@@ -262,11 +262,16 @@
     "slug": "ordena-el-armario",
     "name": "Ordena el Armario",
     "category": "juegos",
-    "status": "Próximamente en Google Play",
+    "status": "En pruebas en Google Play",
     "platform": "Android",
     "genre": "Puzles",
     "description": "Mueve camisetas, botas, relojes y gafas hasta que cada balda quede ordenada por color, por tipo o por símbolo, con los movimientos justos.",
-    "access_notice": "Estamos preparando la prueba en Google Play. Cuando empiece, en esta ficha encontrarás los enlaces para participar.",
+    "access_notice": "La prueba ya está abierta en Google Play. Sigue los tres pasos en orden y con la misma cuenta de Google en todos.",
+    "test_steps": [
+      {"title": "Únete al grupo", "text": "Abre el grupo de Google con la cuenta que usas en Google Play y pulsa «Unirme al grupo».", "label": "UNIRME AL GRUPO", "url": "https://groups.google.com/g/ordena-el-armario-testers"},
+      {"title": "Acepta ser tester", "text": "Con esa misma cuenta, acepta la invitación para probar el juego. Si acabas de entrar en el grupo, puede tardar unos minutos en funcionar.", "label": "ACEPTAR SER TESTER", "url": "https://play.google.com/apps/testing/com.veltora.ordenaelarmario"},
+      {"title": "Descarga el juego", "text": "Instálalo desde Google Play. Para ayudarnos, sigue como tester al menos 14 días seguidos y cuéntanos qué te parece.", "label": "DESCARGAR EL JUEGO", "url": "https://play.google.com/store/apps/details?id=com.veltora.ordenaelarmario"}
+    ],
     "cover": "ordena-el-armario-portada.png",
     "screenshots": [
       {
