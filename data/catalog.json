@@ -59,7 +59,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización del texto: 29 de octubre de 2026. Aplicación Android: com.franky.evopuzzle.",
+            "Última actualización del texto: 19 de diciembre de 2026. Aplicación Android: com.franky.evopuzzle.",
             "Cómo se tratan los datos al jugar a EvoPuzzle, utilizar sus servicios y contactar con la asistencia."
           ]
         },
@@ -144,8 +144,9 @@
             "El juego conserva un registro local acotado para preparar informes: hasta 12 tipos de error y 24 acciones recientes. El diagnóstico Android puede incluir hasta 8 cierres de esta aplicación y consulta un periodo reciente de hasta siete días. No grabamos tu pantalla ni el contenido de otras aplicaciones. El registro evita copiar mensajes libres del motor, variables, contraseñas o recibos.",
             "El informe puede incluir versión del juego y del sistema, modelo, nivel, modo, tamaño del tablero, puntos y turnos, tipo y nivel de avatar, tutoriales, opciones de audio y notificaciones, estado de anuncios, funciones y líneas de código afectadas, fechas y recuentos de errores, y datos técnicos de cierres como motivo y memoria utilizada. No se envía automáticamente a Veltora Studio.",
             "Desde la versión 0.9.43 puedes revisar el contenido del informe antes de enviarlo. Solo se transmite después de tu confirmación. Tu comentario es opcional y se incluye si lo escribes; evita contraseñas, datos bancarios u otra información innecesaria. No se exige tu correo personal para enviar el informe integrado.",
-            "El envío usa FormSubmit para entregar el informe al correo soporte.veltorastudio@gmail.com, alojado en Gmail. Se añade una referencia aleatoria para identificarlo. FormSubmit y los proveedores de conexión y correo pueden tratar IP y datos técnicos para prestar el servicio y prevenir abuso.",
-            "Si falla el envío, el informe puede quedar guardado en el dispositivo para reintentarlo de forma voluntaria. En las versiones que ofrecen «Borrar diagnósticos locales» puedes eliminar ese informe pendiente y los registros locales, incluidos sus respaldos. Esto no retira un mensaje que ya haya llegado al destinatario. Un pequeño marcador local evita reimportar los mismos cierres de Android y se mantiene el límite temporal de envío para prevenir abuso.",
+            "Desde la versión 1.9.81 puedes adjuntar de forma opcional hasta tres capturas de pantalla o imágenes que elijas tú. El juego no hace capturas por su cuenta ni accede al resto de tus fotos. Antes de enviarlas crea una copia reducida sin los metadatos de la imagen original, como la ubicación o el modelo de cámara. Solo se transmiten cuando confirmas el envío, junto con el informe. Revisa que no muestren contraseñas, datos bancarios ni información de otras personas.",
+            "El envío usa FormSubmit para entregar el informe y las imágenes que adjuntes al correo soporte.veltorastudio@gmail.com, alojado en Gmail. Se añade una referencia aleatoria para identificarlo. FormSubmit y los proveedores de conexión y correo pueden tratar IP y datos técnicos para prestar el servicio y prevenir abuso.",
+            "Si falla el envío, el informe puede quedar guardado en el dispositivo para reintentarlo de forma voluntaria. En las versiones que ofrecen «Borrar diagnósticos locales» puedes eliminar ese informe pendiente y los registros locales, incluidos sus respaldos. Esto no retira un mensaje que ya haya llegado al destinatario. Un pequeño marcador local evita reimportar los mismos cierres de Android y se mantiene el límite temporal de envío para prevenir abuso. Las copias de las imágenes adjuntas se guardan en el dispositivo hasta que el envío se completa o borras el informe pendiente.",
             "El botón Contacto abre tu aplicación de correo con la dirección del estudio: no envía un mensaje por sí solo. Si decides enviarlo, recibiremos tu dirección de correo, el texto y los adjuntos que elijas. Utilizamos esas comunicaciones para atenderte e investigar el problema.",
             "Privacidad de FormSubmit · Privacidad de Gmail y Google"
           ],
@@ -201,7 +202,7 @@
             "Diagnósticos e informe pendiente: registros de tamaño limitado hasta su sustitución, confirmación o eliminación local. Las versiones con el nuevo control permiten borrarlos desde Privacidad.",
             "Cuenta y progreso sincronizado: mientras mantengas la cuenta o sean necesarios para el servicio solicitado; se eliminan al tramitar una solicitud válida, salvo la información mínima que legalmente deba conservarse.",
             "Autenticación: los códigos y retos del servicio incluido caducan a los 10 minutos y las sesiones a los 30 días. La caducidad invalida el acceso; los registros temporales se depuran en las operaciones de mantenimiento del servicio. Cerrar sesión revoca la sesión correspondiente.",
-            "Asistencia y correos: durante la atención y el seguimiento necesario; después se eliminan o anonimizan, salvo conservación justificada por obligaciones legales o reclamaciones.",
+            "Asistencia, correos e imágenes adjuntas: durante la atención y el seguimiento necesario; después se eliminan o anonimizan, salvo conservación justificada por obligaciones legales o reclamaciones.",
             "Compras: mientras resulte necesario para entregar y restaurar derechos, prevenir fraude o cumplir obligaciones legales. Los registros propios de Google están sujetos a sus condiciones.",
             "Si una eliminación requiere conservar datos concretos por obligación legal, seguridad o una reclamación, explicaremos el motivo y limitaremos el acceso y el uso a esa finalidad. No conservaremos toda una cuenta indefinidamente para una finalidad limitada. Los proveedores aplican además los plazos y controles de sus propios servicios."
           ]
@@ -242,9 +243,9 @@
         {
           "title": "13. Esta web y cambios de la política",
           "paragraphs": [
-            "Esta página y la de eliminación no incluyen anuncios, formularios de recogida de datos, herramientas de analítica propias, recursos externos incrustados ni cookies publicitarias añadidas por Veltora Studio. Sus enlaces de correo abren tu aplicación de correo; la información se transmite cuando decides enviar el mensaje. El alojamiento de GitHub Pages puede tratar IP y otros datos técnicos para servir y proteger la web.",
+            "Esta página y la de eliminación no incluyen anuncios, formularios de recogida de datos, herramientas de analítica propias, recursos externos incrustados ni cookies publicitarias añadidas por Veltora Studio. Sus enlaces de correo abren tu aplicación de correo; la información se transmite cuando decides enviar el mensaje. El alojamiento de esta web, Cloudflare Pages o GitHub Pages según la dirección que visites, puede tratar IP y otros datos técnicos para servir y proteger la web.",
             "Publicaremos las actualizaciones en esta misma dirección e indicaremos su fecha. Los cambios relevantes se comunicarán por los medios oportunos y se solicitará autorización adicional cuando corresponda. La política no activa servicios que permanezcan deshabilitados en tu instalación.",
-            "Versión de la política: 2.0 · 26 de octubre de 2026. Revisión del proyecto EvoPuzzle 0.9.43; los controles nuevos se identifican en el texto para las instalaciones anteriores."
+            "Versión de la política: 2.1 · 19 de diciembre de 2026. Revisión del proyecto EvoPuzzle 1.9.81; los controles nuevos se identifican en el texto para las instalaciones anteriores."
           ],
           "links": [
             {
