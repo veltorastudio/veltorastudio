@@ -268,9 +268,24 @@
     "description": "Mueve camisetas, botas, relojes y gafas hasta que cada balda quede ordenada por color, por tipo o por símbolo, con los movimientos justos.",
     "access_notice": "La prueba ya está abierta en Google Play. Sigue los tres pasos en orden y con la misma cuenta de Google en todos.",
     "test_steps": [
-      {"title": "Únete al grupo", "text": "Abre el grupo de Google con la cuenta que usas en Google Play y pulsa «Unirme al grupo».", "label": "UNIRME AL GRUPO", "url": "https://groups.google.com/g/ordena-el-armario-testers"},
-      {"title": "Acepta ser tester", "text": "Con esa misma cuenta, acepta la invitación para probar el juego. Si acabas de entrar en el grupo, puede tardar unos minutos en funcionar.", "label": "ACEPTAR SER TESTER", "url": "https://play.google.com/apps/testing/com.veltora.ordenaelarmario"},
-      {"title": "Descarga el juego", "text": "Instálalo desde Google Play. Para ayudarnos, sigue como tester al menos 14 días seguidos y cuéntanos qué te parece.", "label": "DESCARGAR EL JUEGO", "url": "https://play.google.com/store/apps/details?id=com.veltora.ordenaelarmario"}
+      {
+        "title": "Únete al grupo",
+        "text": "Abre el grupo de Google con la cuenta que usas en Google Play y pulsa «Unirme al grupo».",
+        "label": "UNIRME AL GRUPO",
+        "url": "https://groups.google.com/g/ordena-el-armario-testers"
+      },
+      {
+        "title": "Acepta ser tester",
+        "text": "Con esa misma cuenta, acepta la invitación para probar el juego. Si acabas de entrar en el grupo, puede tardar unos minutos en funcionar.",
+        "label": "ACEPTAR SER TESTER",
+        "url": "https://play.google.com/apps/testing/com.veltora.ordenaelarmario"
+      },
+      {
+        "title": "Descarga el juego",
+        "text": "Instálalo desde Google Play. Para ayudarnos, sigue como tester al menos 14 días seguidos y cuéntanos qué te parece.",
+        "label": "DESCARGAR EL JUEGO",
+        "url": "https://play.google.com/store/apps/details?id=com.veltora.ordenaelarmario"
+      }
     ],
     "cover": "ordena-el-armario-portada.png",
     "screenshots": [
@@ -387,6 +402,78 @@
           "title": "10. Cambios",
           "paragraphs": [
             "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "horaxtra",
+    "name": "HoraXtra",
+    "category": "aplicaciones",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Registro de jornada",
+    "description": "Registra tu jornada y calcula cuánto te corresponde por horas extra, noches, festivos y dietas. Puedes ajustar las reglas de cada trabajo y elegir qué día empieza el mes de horas extra.",
+    "access_notice": "Estamos desarrollando HoraXtra. Todavía no está disponible para descargar.",
+    "cover": "horaxtra.png",
+    "screenshots": [],
+    "support_subject": "Consulta sobre HoraXtra",
+    "documents": {
+      "privacy": [
+        {
+          "title": "HoraXtra para Android",
+          "paragraphs": [
+            "Actualización del 20 de diciembre de 2026. Aplicación en desarrollo (com.veltora.horaxtra).",
+            "Responsable: Veltora Studio. Contacto: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "1. Tus datos de trabajo",
+          "paragraphs": [
+            "Tus horas, trabajos, clientes e importes se guardan en tu móvil. Veltora Studio no los recibe. No hace falta crear ninguna cuenta. Si tienes activada la copia de seguridad de Android, Google puede guardar una copia en tu cuenta. Las copias, los PDF y los Excel que crees van donde tú elijas."
+          ]
+        },
+        {
+          "title": "2. Asistencia",
+          "paragraphs": [
+            "Si nos escribes desde la app, se envían tu mensaje, tu correo si lo pones, la versión de la app y de Android, el modelo del móvil y los errores detectados. Pasan por el servicio FormSubmit (https://formsubmit.co) y llegan a nuestro correo. Los usamos solo para ayudarte y arreglar fallos. Si añades capturas, el informe se envía desde tu propia app de correo."
+          ]
+        },
+        {
+          "title": "3. Festivos",
+          "paragraphs": [
+            "Los festivos van dentro de la app. Si pulsas el botón para buscar cambios, se pide a festivos.io el calendario de tu municipio. Ese servicio ve tu dirección IP."
+          ]
+        },
+        {
+          "title": "4. Anuncios (versión gratuita y Pro invitado)",
+          "paragraphs": [
+            "La versión gratuita y Pro invitado muestran anuncios de Google AdMob. Google puede usar el identificador de publicidad, la dirección IP, la ubicación aproximada que se deduce de ella, y datos del móvil, de rendimiento y del uso de los anuncios para mostrarlos, medirlos y evitar el fraude. En el Espacio Económico Europeo, el Reino Unido y Suiza se pide antes tu consentimiento, y puedes cambiarlo en Ajustes → Privacidad de los anuncios. Tus horas, clientes e importes no se envían a AdMob. Más información: https://policies.google.com/privacy"
+          ]
+        },
+        {
+          "title": "5. Suscripción",
+          "paragraphs": [
+            "Google Play gestiona el pago. La app solo sabe si la suscripción está activa. No recibimos los datos de tu tarjeta. Con la suscripción no se cargan anuncios."
+          ]
+        },
+        {
+          "title": "6. Códigos de Pro",
+          "paragraphs": [
+            "Si usas un código que te hemos dado, se envían a una hoja de Google de Veltora Studio el código y una clave creada a partir del identificador de tu móvil, para que solo valga en un móvil. También se guarda cuándo se activó y la última comprobación. Podemos anotar junto al código para quién es. Lo usamos solo para dar y quitar ese acceso. Con un código sigue habiendo anuncios."
+          ]
+        },
+        {
+          "title": "7. Borrar tus datos",
+          "paragraphs": [
+            "Al desinstalar la app se borra lo que guarda en el móvil. Las copias que hayas guardado fuera las tienes que borrar tú. Para ver, corregir o borrar lo que enviaste a Asistencia o los datos de tu código, escríbenos. También puedes restablecer o borrar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "8. Menores",
+          "paragraphs": [
+            "HoraXtra es una herramienta de trabajo y no está dirigida a menores."
           ]
         }
       ]
