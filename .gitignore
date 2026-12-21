@@ -3,3 +3,10 @@ preview/
 __pycache__/
 *.pyc
 dist/
+
+# Solo en el ordenador (no se sube a GitHub)
+VERIFICACION.md
+docs/
+scripts/
+data/
+infrastructure/
