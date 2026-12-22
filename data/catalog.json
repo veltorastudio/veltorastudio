@@ -316,7 +316,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 17 de diciembre de 2026. Aplicación Android: com.veltora.ordenaelarmario.",
+            "Última actualización: 22 de diciembre de 2026. Aplicación Android: com.veltora.ordenaelarmario.",
             "Aquí explicamos cómo se tratan los datos al jugar a Ordena el Armario (en inglés, Sort the Wardrobe) y al escribir a la asistencia."
           ]
         },
@@ -363,13 +363,14 @@
         {
           "title": "5. Compras",
           "paragraphs": [
-            "Premium es una compra opcional que quita los anuncios. La gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios: hasta la versión 1.1 es una compra única y desde la 1.2 es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo."
           ]
         },
         {
           "title": "6. Asistencia",
           "paragraphs": [
-            "Si nos escribes, usamos tu dirección de correo y el contenido del mensaje para responderte. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+            "Desde la versión 1.2 puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus monedas, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
           ]
         },
         {
