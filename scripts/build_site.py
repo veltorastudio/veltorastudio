@@ -106,6 +106,17 @@ def card(item, featured=False):
     return f'''<article class="{cls}" data-search-text="{e(words)}"><a class="feature-art" href="{url}" aria-label="Ficha de {e(item['name'])}"><img src="{BASE}assets/{e(item['cover'])}" width="675" height="1200" alt="Portada ilustrada de {e(item['name'])}" loading="lazy"></a><div class="feature-copy"><span class="badge">{e(badge)}</span><{tag}><a href="{url}">{e(item['name'])}</a></{tag}>{tagline}<p>{e(item['description'])}</p>{summary}</div></article>'''
 
 
+def mini_card(item):
+    """Ficha pequeña para lo que todavía no está publicado: caben varias en una pantalla."""
+    words = ' '.join([item['name'], item['genre'], item['platform'], item['description']])
+    badge = item['status'].split(' · ')[-1]
+    return f'''<a class="mini-card" href="{product_url(item)}" data-search-text="{e(words)}"><img src="{BASE}assets/{e(item.get('thumb', item['cover']))}" width="320" height="240" alt="" loading="lazy"><div><span class="badge">{e(badge)}</span><h3>{e(item['name'])}</h3><p>{e(item.get('summary', item['description']))}</p></div></a>'''
+
+
+def mini_grid(items):
+    return f'<div class="mini-grid">{"".join(mini_card(item) for item in items)}</div>'
+
+
 def validate():
     seen = set()
     assert BASE.startswith('/') and BASE.endswith('/')
@@ -136,14 +147,14 @@ def validate():
                 assert section['title'].strip() and section['paragraphs'], f'{key}: sección incompleta'
                 for link in section.get('links', []):
                     assert link['label'].strip() and is_https_url(link['url']), link['url']
-        for name in [item['cover']] + [shot['file'] for shot in item.get('screenshots', [])]:
+        for name in [item['cover'], item.get('thumb', item['cover'])] + [shot['file'] for shot in item.get('screenshots', [])]:
             assert Path(name).name == name and (ROOT / 'assets' / name).is_file(), name
 
 
 def home():
     game = next(item for item in CATALOG if item['slug'] == STUDIO['featured_product'])
     upcoming = [item for item in CATALOG if not item.get('store_url')]
-    upcoming_html = f'''<section class="section" aria-labelledby="upcoming-title"><div class="section-top"><h2 id="upcoming-title">Próximamente</h2></div>{"".join(card(item, True) for item in upcoming)}</section>''' if upcoming else ''
+    upcoming_html = f'''<section class="section" aria-labelledby="upcoming-title"><div class="section-top"><h2 id="upcoming-title">Próximamente</h2></div>{mini_grid(upcoming)}</section>''' if upcoming else ''
     body = f'''<div class="wrap"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><div class="eyebrow">INDEPENDIENTE POR NATURALEZA</div><h1 id="hero-title">CREAMOS<br>TU PRÓXIMO<br><span class="neon">UNIVERSO.</span></h1><p class="lead">Juegos que ponen a prueba tu ingenio. Aplicaciones que simplifican tu día. Una misma forma de crear: Veltora Studio.</p><div class="actions">{button(BASE+'juegos/', 'EXPLORAR JUEGOS', True)}{button(BASE+'aplicaciones/', 'VER APLICACIONES')}</div><div class="subline"><span>JUEGOS + APPS</span><i aria-hidden="true"></i><span>ANDROID</span><i aria-hidden="true"></i><span>IDEAS PROPIAS</span></div></div><div class="hero-art"><img src="{BASE}assets/portal.svg" width="700" height="660" alt="Símbolo V de Veltora en un portal tecnológico con órbitas y fichas de números"><div class="hud" aria-hidden="true">VELTORA / CREATIVE ZONE<strong>PLAY. DISCOVER. EVOLVE.</strong></div><a class="hero-pick" href="{product_url(game)}"><img src="{BASE}assets/{game['cover']}" width="50" height="50" alt=""><div><small>{e(game['status'].upper())}</small><strong>{e(game['name'])}</strong></div><span class="pick-arrow" aria-hidden="true">↗</span></a></div></section>
 <div class="routes"><a class="route" href="{BASE}juegos/"><span class="route-code">01 /</span><div><h2>JUEGOS</h2><p>Tu próximo reto empieza aquí.</p></div><span class="arrow" aria-hidden="true">↗</span></a><a class="route" href="{BASE}aplicaciones/"><span class="route-code">02 /</span><div><h2>APLICACIONES</h2><p>Ideas útiles. Menos complicaciones.</p></div><span class="arrow" aria-hidden="true">↗</span></a></div>
 <section class="section" aria-labelledby="featured-title"><div class="section-top"><h2 id="featured-title">Juego destacado</h2></div>{card(game, True)}</section>
@@ -168,7 +179,12 @@ def catalog(category, title, heading, intro):
     if entries:
         singular = 'juego' if category == 'juegos' else 'aplicación'
         plural = 'juegos' if category == 'juegos' else 'aplicaciones'
-        listing = f'''<div class="catalog-toolbar"><label class="search" for="buscar">Buscar {e(title.lower())}<input id="buscar" data-search data-kind="{category}" type="search" maxlength="100" placeholder="Nombre o tipo de experiencia" autocomplete="off"></label><span class="count" data-count aria-live="polite" aria-atomic="true">{len(entries)} {singular if len(entries) == 1 else plural}</span></div><div class="catalog-grid">{''.join(card(item) for item in entries)}</div><p class="no-results" data-empty role="status" hidden>No hay resultados. Prueba otro nombre o borra la búsqueda.</p>'''
+        ready = [item for item in entries if item.get('store_url')]
+        upcoming = [item for item in entries if not item.get('store_url')]
+        groups = f'<div class="catalog-grid">{"".join(card(item) for item in ready)}</div>' if ready else ''
+        if upcoming:
+            groups += f'<section class="soon" data-group aria-labelledby="soon-title"><h2 id="soon-title">Próximamente</h2>{mini_grid(upcoming)}</section>'
+        listing = f'''<div class="catalog-toolbar"><label class="search" for="buscar">Buscar {e(title.lower())}<input id="buscar" data-search data-kind="{category}" type="search" maxlength="100" placeholder="Nombre o tipo de experiencia" autocomplete="off"></label><span class="count" data-count aria-live="polite" aria-atomic="true">{len(entries)} {singular if len(entries) == 1 else plural}</span></div>{groups}<p class="no-results" data-empty role="status" hidden>No hay resultados. Prueba otro nombre o borra la búsqueda.</p>'''
     else:
         listing = f'''<div class="empty-state"><div class="empty-art" aria-hidden="true">+</div><div><span class="badge">NUEVAS IDEAS EN CAMINO</span><h2>Lo siguiente empieza<br>con una buena idea.</h2><p>Todavía no hay aplicaciones publicadas en este catálogo. Aquí aparecerán cuando estén listas, con su ficha, soporte y privacidad.</p><div class="actions">{button(BASE+'contacto/', 'CONTACTAR CON EL ESTUDIO')}</div></div></div>'''
     body = crumb(title) + f'<div class="wrap"><section class="page-intro"><div class="eyebrow">EXPLORA / {e(title.upper())}</div><h1>{heading}</h1><p class="lead">{intro}</p></section><section class="catalog-area" aria-label="Catálogo de {e(title.lower())}">{listing}</section></div>'

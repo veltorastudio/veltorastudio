@@ -265,6 +265,7 @@
     "status": "En pruebas en Google Play",
     "platform": "Android",
     "genre": "Puzles",
+    "summary": "Ordena la ropa y deja cada balda perfecta.",
     "description": "Mueve camisetas, botas, relojes y gafas hasta que cada balda quede ordenada por color, por tipo o por símbolo, con los movimientos justos.",
     "access_notice": "La prueba ya está abierta en Google Play. Sigue los tres pasos en orden y con la misma cuenta de Google en todos.",
     "test_steps": [
@@ -409,12 +410,263 @@
     }
   },
   {
+    "slug": "moonlit-bakery-tycoon",
+    "name": "Moonlit Bakery Tycoon",
+    "category": "juegos",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Gestión y puzles",
+    "tagline": "Una panadería que trabaja a la luz de la luna.",
+    "summary": "Hornea de noche y llena las cajas del desayuno.",
+    "description": "Dirige una panadería nocturna: amasa, hornea, contrata ayudantes y prepara las cajas de reparto antes de que amanezca.",
+    "access_notice": "Estamos desarrollando Moonlit Bakery Tycoon. Todavía no está disponible para descargar.",
+    "cover": "moonlit-bakery-tycoon.jpg",
+    "features": [
+      {
+        "title": "Tu obrador, a tu manera.",
+        "text": "Mejora el amasado, abre hornos nuevos y descubre recetas."
+      },
+      {
+        "title": "Cada caja es un puzle.",
+        "text": "Lee las flechas de cada sello, elige el molde y gíralo hasta que encaje."
+      },
+      {
+        "title": "La masa no se detiene.",
+        "text": "Tus ayudantes siguen produciendo un tiempo mientras no estás."
+      }
+    ],
+    "screenshots": [],
+    "support_subject": "Consulta sobre Moonlit Bakery Tycoon",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.moonlitbakerytycoon.",
+            "Aquí explicamos cómo se tratarán los datos al usar Moonlit Bakery Tycoon y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Moonlit Bakery Tycoon es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo las monedas, el progreso, los ajustes, la hora de la última partida y si tienes Premium. También guarda los errores técnicos que detecta, por si decides escribir a la asistencia.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners, anuncios a pantalla completa en las pausas del juego y anuncios voluntarios que dan monedas.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es opcional: una compra única que quita los anuncios. También se pueden comprar paquetes de monedas. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo. También guarda en tu dispositivo el identificador de cada compra de monedas, para no sumarla dos veces."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros que incluye la versión, el modelo y el idioma del móvil, la versión de Android y los errores técnicos detectados, y puedes añadir hasta 3 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Moonlit Bakery Tycoon está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tick-tock-workshop",
+    "name": "Tick Tock Workshop",
+    "category": "juegos",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Gestión",
+    "tagline": "Devuelve la vida a relojes antiguos.",
+    "summary": "Restaura relojes antiguos en tu propio taller.",
+    "description": "Abre un taller de relojería, restaura piezas antiguas y completa una vitrina de coleccionista. El taller sigue ganando monedas un tiempo aunque no estés.",
+    "access_notice": "Estamos desarrollando Tick Tock Workshop. Todavía no está disponible para descargar.",
+    "cover": "tick-tock-workshop.jpg",
+    "features": [
+      {
+        "title": "Herramientas que se notan.",
+        "text": "Mejora tus herramientas, la lupa y el banco de trabajo."
+      },
+      {
+        "title": "Un equipo de aprendices.",
+        "text": "Contrátalos y sube su nivel para que el taller no pare."
+      },
+      {
+        "title": "Una vitrina por completar.",
+        "text": "Quince relojes de colección, y cada uno aumenta lo que ganas."
+      }
+    ],
+    "screenshots": [],
+    "support_subject": "Consulta sobre Tick Tock Workshop",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.ticktockworkshop.",
+            "Aquí explicamos cómo se tratarán los datos al usar Tick Tock Workshop y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Tick Tock Workshop es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo las monedas, el progreso, los ajustes, la hora de la última partida y si tienes Premium. También guarda los errores técnicos que detecta, por si decides escribir a la asistencia.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners, anuncios a pantalla completa en las pausas del juego y anuncios voluntarios que dan monedas.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es opcional: una compra única que quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego. No se envían tus monedas, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Tick Tock Workshop está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
     "slug": "horaxtra",
     "name": "HoraXtra",
     "category": "aplicaciones",
     "status": "Próximamente · En desarrollo",
     "platform": "Android",
     "genre": "Registro de jornada",
+    "summary": "Tus horas extra, noches y dietas, calculadas.",
     "description": "Registra tu jornada y calcula cuánto te corresponde por horas extra, noches, festivos y dietas. Puedes ajustar las reglas de cada trabajo y elegir qué día empieza el mes de horas extra.",
     "access_notice": "Estamos desarrollando HoraXtra. Todavía no está disponible para descargar.",
     "cover": "horaxtra.png",
@@ -425,8 +677,8 @@
         {
           "title": "HoraXtra para Android",
           "paragraphs": [
-            "Actualización del 20 de diciembre de 2026. Aplicación en desarrollo (com.veltora.horaxtra).",
-            "Responsable: Veltora Studio. Contacto: soporte.veltorastudio@gmail.com"
+            "Actualización del 24 de diciembre de 2026. Aplicación en desarrollo (com.veltora.horaxtra).",
+            "Responsable: Francisco Javier Ruiz Vidal, Veltora Studio, España. Contacto: soporte.veltorastudio@gmail.com"
           ]
         },
         {
@@ -475,6 +727,150 @@
           "title": "8. Menores",
           "paragraphs": [
             "HoraXtra es una herramienta de trabajo y no está dirigida a menores."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "devtestbridge",
+    "name": "DevTestBridge",
+    "category": "aplicaciones",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Herramienta para desarrolladores",
+    "tagline": "Catorce días, doce testers, nada olvidado.",
+    "summary": "Consigue testers para tu app ayudando a otros.",
+    "description": "Intercambia pruebas con otros desarrolladores de Android: tú pruebas su app y ellos la tuya. Lleva la cuenta de los 14 días y te recuerda qué app toca abrir.",
+    "access_notice": "Estamos desarrollando DevTestBridge. Todavía no está disponible para descargar.",
+    "cover": "devtestbridge-1.jpg",
+    "thumb": "devtestbridge-icono.png",
+    "features": [
+      {
+        "title": "Tú pruebas, ellos prueban.",
+        "text": "Encuentra apps en el tablón, propón un intercambio y ayudaos mutuamente."
+      },
+      {
+        "title": "Los 14 días, a la vista.",
+        "text": "Sabes quién ha abierto tu app cada día y cuál te toca abrir hoy."
+      },
+      {
+        "title": "Comparte tu enlace.",
+        "text": "Quien lo abre acepta la invitación y ve los pasos para entrar en la prueba."
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "devtestbridge-3.jpg",
+        "alt": "Seguimiento de tu app: quién la prueba y qué días la abre",
+        "caption": "Sabes quién prueba tu app y qué días la abre."
+      },
+      {
+        "file": "devtestbridge-4.jpg",
+        "alt": "Seguimiento de una prueba día a día",
+        "caption": "Los 14 días de cada prueba, a la vista."
+      },
+      {
+        "file": "devtestbridge-5.jpg",
+        "alt": "Pantalla de Chispas",
+        "caption": "Ganas Chispas al usar las apps de los demás."
+      }
+    ],
+    "deletion_url": "https://franky-01.taild5b2dd.ts.net/delete",
+    "support_subject": "Consulta sobre DevTestBridge",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 24 de diciembre de 2026. Aplicación Android: com.veltora.devtestbridge.",
+            "La app la enseña también en inglés, portugués, francés y alemán."
+          ]
+        },
+        {
+          "title": "1. Quién responde de tus datos",
+          "paragraphs": [
+            "Francisco Javier Ruiz Vidal (Veltora Studio, España) desarrolla la app DevTestBridge y responde de tus datos. Para cualquier duda de privacidad: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Qué datos usamos y para qué",
+          "paragraphs": [
+            "Tu cuenta: nombre de usuario, contraseña y código de recuperación, fecha de alta y última vez que entraste. Sirven para que puedas entrar. La contraseña y el código se guardan transformados y nadie puede leerlos.",
+            "Lo que publicas: tus apps, su descripción y sus enlaces de grupo y de prueba. Sirven para que otras personas las prueben.",
+            "Tus intercambios: con quién los haces, qué días abres cada app y las notas que mandas. Sirven para que los dos sepáis cómo va la prueba.",
+            "Tus Chispas, tu avatar, tus pausas, tus amigos, a quién bloqueas y los vídeos que ves para destacar una app. Sirven para que funcionen esas partes de la app.",
+            "Las denuncias que haces: qué denuncias y el motivo. Sirven para revisar abusos.",
+            "El uso de tus apps, solo si activas la cuenta automática. La app lee en tu móvil qué apps se abrieron en los últimos 7 días, se queda solo con las de tu lista y envía a nuestro servidor los días en que las abriste. No envía las demás.",
+            "El enlace de invitación desde el que instalaste la app, si fue así. Nos lo da Google Play y sirve para enseñarte esa invitación.",
+            "Tu dirección IP. El servidor la usa en memoria para frenar abusos y no la guarda en ningún archivo.",
+            "Lo que nos escribes a Asistencia: tu correo, tu mensaje y lo que decidas adjuntar. Sirve para responderte.",
+            "No pedimos tu nombre real ni tu teléfono. En tu móvil quedan una copia de lo anterior, tus ajustes y, si algo falla, un breve registro técnico que solo se envía si tú lo añades a un mensaje."
+          ]
+        },
+        {
+          "title": "3. Por qué podemos usarlos",
+          "paragraphs": [
+            "Para darte el servicio que pides al crear la cuenta. Sin nombre de usuario y contraseña no se puede crear.",
+            "Con tu permiso: la cuenta automática, los avisos y los anuncios personalizados. Puedes retirarlo cuando quieras en los ajustes de la app o del móvil.",
+            "Por nuestro interés legítimo en que la app sea segura: frenar abusos y revisar denuncias.",
+            "No tomamos decisiones automáticas que te afecten de forma importante."
+          ]
+        },
+        {
+          "title": "4. Quién los ve",
+          "paragraphs": [
+            "Quien ha iniciado sesión ve las apps del tablón, tu nombre de usuario y tu avatar.",
+            "Quien abre un enlace de invitación tuyo ve el nombre de la app y tu nombre de usuario, aunque no tenga cuenta.",
+            "La persona con la que haces un intercambio ve además tus días, tus notas y tus enlaces de grupo y de prueba.",
+            "Google, que muestra los anuncios y nos presta el correo de Asistencia.",
+            "Telegram, por donde nos llegan los avisos de denuncias, con el nombre de la app o persona denunciada y el motivo.",
+            "Tailscale, que transporta las conexiones hasta nuestro servidor. Van cifradas y no puede leerlas.",
+            "No vendemos tus datos. Google, Telegram y Tailscale pueden tratar datos fuera del Espacio Económico Europeo, según sus políticas: https://policies.google.com/privacy https://telegram.org/privacy https://tailscale.com/privacy-policy"
+          ]
+        },
+        {
+          "title": "5. Anuncios",
+          "paragraphs": [
+            "Los muestra Google AdMob. Puede recoger tu dirección IP, con la que se estima una ubicación aproximada, el identificador de publicidad y otros identificadores del dispositivo, cómo usas la app y los anuncios, y datos técnicos de fallos y rendimiento. Los usa para mostrar anuncios, medirlos y evitar fraudes. Donde la ley lo exige, un mensaje te pide permiso antes, y puedes cambiar tu elección en Ajustes. También puedes borrar el identificador de publicidad en los ajustes de Android. Más información: https://policies.google.com/technologies/partner-sites"
+          ]
+        },
+        {
+          "title": "6. Cuánto tiempo los guardamos",
+          "paragraphs": [
+            "Los datos de tu cuenta, mientras la tengas. Si la borras, desaparecen del servidor al momento y de las copias de seguridad en 30 días como máximo.",
+            "Las denuncias, 12 meses, o hasta que se resuelven si tardan más. Si borras tu cuenta, dejan de estar unidas a ti como denunciante. Si la denuncia es sobre ti, conserva tu nombre de usuario y lo denunciado durante ese plazo, por seguridad.",
+            "Los mensajes de Asistencia, lo necesario para atenderlos y, como máximo, 12 meses."
+          ]
+        },
+        {
+          "title": "7. Cómo los protegemos",
+          "paragraphs": [
+            "Las conexiones van cifradas. Las contraseñas no se pueden leer. Los datos están en un servidor propio, al que solo entra quien lo administra."
+          ]
+        },
+        {
+          "title": "8. Cómo borrar tu cuenta y tus datos",
+          "paragraphs": [
+            "En la app: Ajustes, Cuenta, Borrar cuenta. Sin la app: https://franky-01.taild5b2dd.ts.net/delete"
+          ]
+        },
+        {
+          "title": "9. Tus derechos",
+          "paragraphs": [
+            "Puedes pedir ver, corregir, borrar o llevarte tus datos, y limitar su uso u oponerte a él. Escribe a soporte.veltorastudio@gmail.com y te responderemos en un mes como máximo. Si crees que no lo hacemos bien, puedes reclamar ante la autoridad de protección de datos de tu país; en España es la Agencia Española de Protección de Datos: https://www.aepd.es"
+          ]
+        },
+        {
+          "title": "10. Edad",
+          "paragraphs": [
+            "DevTestBridge es para personas de 18 años o más."
+          ]
+        },
+        {
+          "title": "11. Cambios",
+          "paragraphs": [
+            "Si cambiamos algo importante, lo pondremos en esta página y lo avisaremos en la app."
           ]
         }
       ]
