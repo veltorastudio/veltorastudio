@@ -12,7 +12,15 @@ https://veltorastudio.github.io/veltorastudio/juegos/moonlit-bakery-tycoon/
 https://veltorastudio.github.io/veltorastudio/juegos/moonlit-bakery-tycoon/privacidad/
 https://veltorastudio.github.io/veltorastudio/juegos/tick-tock-workshop/
 https://veltorastudio.github.io/veltorastudio/juegos/tick-tock-workshop/privacidad/
+https://veltorastudio.github.io/veltorastudio/juegos/plug-alley/
+https://veltorastudio.github.io/veltorastudio/juegos/plug-alley/privacidad/
+https://veltorastudio.github.io/veltorastudio/juegos/knot-harbor/
+https://veltorastudio.github.io/veltorastudio/juegos/knot-harbor/privacidad/
 https://veltorastudio.github.io/veltorastudio/aplicaciones/horaxtra/
 https://veltorastudio.github.io/veltorastudio/aplicaciones/horaxtra/privacidad/
 https://veltorastudio.github.io/veltorastudio/aplicaciones/devtestbridge/
 https://veltorastudio.github.io/veltorastudio/aplicaciones/devtestbridge/privacidad/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/tickbraid/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/tickbraid/privacidad/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/potcanopy/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/potcanopy/privacidad/

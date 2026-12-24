@@ -661,6 +661,257 @@
     }
   },
   {
+    "slug": "plug-alley",
+    "name": "Plug Alley",
+    "category": "juegos",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Puzles",
+    "tagline": "Devuelve la luz a cada calle.",
+    "summary": "Reparte la corriente y enciende el barrio.",
+    "description": "Un juego de puzles eléctricos: tiende el cable desde la toma, reparte la potencia y devuelve la luz a las calles del barrio.",
+    "access_notice": "Estamos desarrollando Plug Alley. Todavía no está disponible para descargar.",
+    "cover": "plug-alley.jpg",
+    "features": [
+      {
+        "title": "El cable cuenta.",
+        "text": "Busca el recorrido más corto y evita las zonas húmedas."
+      },
+      {
+        "title": "Cuidado con el calor.",
+        "text": "Reparte la potencia para no sobrecargar ningún tramo."
+      },
+      {
+        "title": "Sin prisa.",
+        "text": "Deshacer es gratis: prueba hasta dar con la solución."
+      }
+    ],
+    "screenshots": [],
+    "support_subject": "Consulta sobre Plug Alley",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.plugalley.",
+            "Aquí explicamos cómo se tratarán los datos al usar Plug Alley y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Plug Alley es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo el progreso, las estrellas, las monedas, los ajustes y si tienes Premium. También guarda los errores técnicos que detecta, por si decides escribir a la asistencia.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners, anuncios a pantalla completa en las pausas del juego y anuncios voluntarios que dan monedas.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es opcional: una compra única que quita los anuncios. También se pueden comprar paquetes de monedas. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo. También guarda en tu dispositivo el identificador de cada compra de monedas, para no sumarla dos veces."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros que incluye la versión, el modelo y el idioma del móvil, la versión de Android y los errores técnicos detectados, y puedes añadir hasta 3 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Plug Alley está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    },
+    "thumb": "plug-alley-mini.jpg"
+  },
+  {
+    "slug": "knot-harbor",
+    "name": "Knot Harbor",
+    "category": "juegos",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Puzles",
+    "tagline": "Amarra un puerto a la marea.",
+    "summary": "Amarra cada barco para que aguante la marea.",
+    "description": "Un puerto pesquero despierta tras la tormenta. Elige cómo amarrar cada barco para que los cabos aguanten con la marea baja y con la alta.",
+    "access_notice": "Estamos desarrollando Knot Harbor. Todavía no está disponible para descargar.",
+    "cover": "knot-harbor.jpg",
+    "features": [
+      {
+        "title": "La marea manda.",
+        "text": "Muévela a mano y mira qué cabos se aflojan o se tensan."
+      },
+      {
+        "title": "Cabos sin cruces.",
+        "text": "Encuentra el amarre que sujeta el barco sin que los cabos se crucen."
+      },
+      {
+        "title": "A tu ritmo.",
+        "text": "Deshacer es gratis y las ayudas son opcionales."
+      }
+    ],
+    "screenshots": [],
+    "support_subject": "Consulta sobre Knot Harbor",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.knotharbor.",
+            "Aquí explicamos cómo se tratarán los datos al usar Knot Harbor y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Knot Harbor es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo el progreso, las monedas, los ajustes, las mejoras, las fechas del reto diario y si tienes Premium.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners, anuncios a pantalla completa en las pausas del juego y anuncios voluntarios que dan monedas.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es opcional: una compra única que quita los anuncios. También se pueden comprar paquetes de monedas. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo. También guarda en tu dispositivo el identificador de cada compra de monedas, para no sumarla dos veces."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros, y puedes añadir hasta 5 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Knot Harbor está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
     "slug": "horaxtra",
     "name": "HoraXtra",
     "category": "aplicaciones",
@@ -876,5 +1127,271 @@
         }
       ]
     }
+  },
+  {
+    "slug": "tickbraid",
+    "name": "Tickbraid",
+    "category": "aplicaciones",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Rutinas y tiempo",
+    "tagline": "Cada rutina, paso a paso.",
+    "summary": "Un cronómetro visual para tus rutinas.",
+    "description": "Divide tus rutinas en pasos con nombre, color y duración, y mira de un vistazo cuánto queda y qué viene después.",
+    "access_notice": "Estamos desarrollando Tickbraid. Todavía no está disponible para descargar.",
+    "cover": "tickbraid.jpg",
+    "features": [
+      {
+        "title": "Rutinas a tu medida.",
+        "text": "Crea, ordena y duplica pasos, o empieza desde una plantilla."
+      },
+      {
+        "title": "Siempre sabes qué toca.",
+        "text": "El paso actual, el siguiente y el avance total, en una pantalla."
+      },
+      {
+        "title": "Tus rutinas son tuyas.",
+        "text": "Se guardan en tu móvil y puedes exportarlas cuando quieras."
+      }
+    ],
+    "screenshots": [],
+    "support_subject": "Consulta sobre Tickbraid",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.tickbraid.",
+            "Aquí explicamos cómo se tratarán los datos al usar Tickbraid y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Tickbraid es una aplicación de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "La app guarda en tu dispositivo tus rutinas, los ajustes, la sesión en marcha, el historial y si tienes Premium.",
+            "No hace falta crear una cuenta. La app no solicita acceso a contactos, cámara, micrófono ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando la app. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Avisos y exportación",
+          "paragraphs": [
+            "Si lo permites, la app muestra avisos y sigue contando el tiempo con la pantalla apagada. Puedes retirar ese permiso en los ajustes de Android.",
+            "Puedes exportar una rutina a un archivo. Se guarda donde tú elijas, y ese lugar puede tener su propia política."
+          ]
+        },
+        {
+          "title": "4. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners y, a veces, anuncios a pantalla completa o voluntarios.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, la app no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "5. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir usando la app. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes de la app. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "6. Compras",
+          "paragraphs": [
+            "Premium es opcional: una compra única que quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "7. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros, y puedes añadir hasta 5 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar la app. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "8. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "9. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "10. Menores",
+          "paragraphs": [
+            "Tickbraid está dirigida a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "11. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    },
+    "thumb": "tickbraid-mini.jpg"
+  },
+  {
+    "slug": "potcanopy",
+    "name": "PotCanopy",
+    "category": "aplicaciones",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Plantas y balcón",
+    "tagline": "Tu balcón, maceta a maceta.",
+    "summary": "Una guía para cultivar en macetas.",
+    "description": "Una guía de cultivo en balcón: consulta fichas de plantas, compara lo que necesitan y lleva un diario de tus macetas.",
+    "access_notice": "Estamos desarrollando PotCanopy. Todavía no está disponible para descargar.",
+    "cover": "potcanopy.jpg",
+    "features": [
+      {
+        "title": "Fichas para macetas.",
+        "text": "Siembra, luz, riego, recipiente y problemas frecuentes."
+      },
+      {
+        "title": "Según dónde vives.",
+        "text": "Tú eliges hemisferio, clima y meses de heladas; no se pide tu ubicación."
+      },
+      {
+        "title": "Tu diario.",
+        "text": "Notas, fotos y recordatorios de cada planta."
+      }
+    ],
+    "screenshots": [],
+    "support_subject": "Consulta sobre PotCanopy",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.potcanopy.",
+            "Aquí explicamos cómo se tratarán los datos al usar PotCanopy y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "PotCanopy es una aplicación de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "La app guarda en tu dispositivo tus plantas, tus notas, las fotos que añadas, los recordatorios, los ajustes y si tienes Premium.",
+            "No hace falta crear una cuenta. La app no solicita acceso a contactos, cámara, micrófono, tu galería completa ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando la app. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Fotos y recordatorios",
+          "paragraphs": [
+            "Solo se usan las fotos que tú eliges. La app guarda una copia reducida en tu móvil y no nos la envía.",
+            "Los recordatorios se crean en tu móvil y necesitan tu permiso para mostrar avisos."
+          ]
+        },
+        {
+          "title": "4. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners y, a veces, anuncios a pantalla completa o voluntarios.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, la app no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "5. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir usando la app. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes de la app. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "6. Compras",
+          "paragraphs": [
+            "Premium es opcional: una compra única que quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "7. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros, y puedes añadir hasta 5 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar la app. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "8. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "9. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "10. Menores",
+          "paragraphs": [
+            "PotCanopy está dirigida a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "11. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    },
+    "thumb": "potcanopy-mini.jpg"
   }
 ]
