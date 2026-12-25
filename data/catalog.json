@@ -1057,7 +1057,7 @@
             "El enlace de invitación desde el que instalaste la app, si fue así. Nos lo da Google Play y sirve para enseñarte esa invitación.",
             "Tu dirección IP. El servidor la usa en memoria para frenar abusos y no la guarda en ningún archivo.",
             "Lo que nos escribes a Asistencia: tu correo, tu mensaje y lo que decidas adjuntar. Sirve para responderte.",
-            "No pedimos tu nombre real ni tu teléfono. En tu móvil quedan una copia de lo anterior, tus ajustes y, si algo falla, un breve registro técnico que solo se envía si tú lo añades a un mensaje."
+            "No pedimos tu nombre real ni tu teléfono. En tu móvil quedan una copia de lo anterior, tus ajustes y, si algo falla, un breve registro técnico que solo se envía si tú lo añades a un mensaje. Lo que apuntas a mano (pruebas y testers) no sale del móvil y se queda en él si cierras sesión, por si vuelves; se borra al borrar la cuenta en la app."
           ]
         },
         {
