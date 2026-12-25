@@ -1035,7 +1035,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 24 de diciembre de 2026. Aplicación Android: com.veltora.devtestbridge.",
+            "Última actualización: 25 de diciembre de 2026. Aplicación Android: com.veltora.devtestbridge.",
             "La app la enseña también en inglés, portugués, francés y alemán."
           ]
         },
@@ -1051,10 +1051,13 @@
             "Tu cuenta: nombre de usuario, contraseña y código de recuperación, fecha de alta y última vez que entraste. Sirven para que puedas entrar. La contraseña y el código se guardan transformados y nadie puede leerlos.",
             "Lo que publicas: tus apps, su descripción y sus enlaces de grupo y de prueba. Sirven para que otras personas las prueben.",
             "Tus intercambios: con quién los haces, qué días abres cada app y las notas que mandas. Sirven para que los dos sepáis cómo va la prueba.",
-            "Tus Chispas, tu avatar, tus pausas, tus amigos, a quién bloqueas y los vídeos que ves para destacar una app. Sirven para que funcionen esas partes de la app.",
+            "La versión que tienes instalada de las apps que pruebas y de las tuyas, si te las instaló Google Play. La app pregunta a tu móvil solo por esas, no por las demás. Sirve para que su dueño sepa quién tiene ya la última versión.",
+            "Cuántas apps has terminado. Al marcar una como terminada o quitarla, se borra del servidor. De las terminadas queda el número y una huella que solo sirve para no contar dos veces la misma. A quien la probaba le queda un aviso con el nombre de la app y el tuyo, hasta que lo cierra o 30 días como máximo.",
+            "Tus Chispas, tu avatar, tus pausas, tus amigos y las invitaciones de amistad, a quién bloqueas y los vídeos que ves para destacar una app. Sirven para que funcionen esas partes de la app.",
             "Las denuncias que haces: qué denuncias y el motivo. Sirven para revisar abusos.",
             "El uso de tus apps, solo si activas la cuenta automática. La app lee en tu móvil qué apps se abrieron en los últimos 7 días, se queda solo con las de tu lista y envía a nuestro servidor los días en que las abriste. No envía las demás.",
             "El enlace de invitación desde el que instalaste la app, si fue así. Nos lo da Google Play y sirve para enseñarte esa invitación.",
+            "Un identificador de tu móvil para avisarte, solo si activas los avisos de mensajes y propuestas. Nos lo da el servicio de mensajes de Google (Firebase). Se borra de nuestro servidor al apagar los avisos, al cerrar sesión o al borrar la cuenta.",
             "Tu dirección IP. El servidor la usa en memoria para frenar abusos y no la guarda en ningún archivo.",
             "Lo que nos escribes a Asistencia: tu correo, tu mensaje y lo que decidas adjuntar. Sirve para responderte.",
             "No pedimos tu nombre real ni tu teléfono. En tu móvil quedan una copia de lo anterior, tus ajustes y, si algo falla, un breve registro técnico que solo se envía si tú lo añades a un mensaje. Lo que apuntas a mano (pruebas y testers) no sale del móvil y se queda en él si cierras sesión, por si vuelves; se borra al borrar la cuenta en la app."
@@ -1072,10 +1075,10 @@
         {
           "title": "4. Quién los ve",
           "paragraphs": [
-            "Quien ha iniciado sesión ve las apps del tablón, tu nombre de usuario y tu avatar.",
+            "Quien ha iniciado sesión ve las apps del tablón, tu nombre de usuario, tu avatar y cuántas apps tienes en pruebas y terminadas.",
             "Quien abre un enlace de invitación tuyo ve el nombre de la app y tu nombre de usuario, aunque no tenga cuenta.",
-            "La persona con la que haces un intercambio ve además tus días, tus notas y tus enlaces de grupo y de prueba.",
-            "Google, que muestra los anuncios y nos presta el correo de Asistencia.",
+            "La persona con la que haces un intercambio ve además tus días, tus notas, la versión que tienes de su app, lo que cuentas de tus versiones nuevas y tus enlaces de grupo y de prueba.",
+            "Google, que muestra los anuncios, nos presta el correo de Asistencia y, si activas los avisos de mensajes y propuestas, los lleva a tu móvil. Para eso recibe ese identificador, el nombre de usuario de quien te escribe y el tipo de aviso, nunca el texto de las notas.",
             "Telegram, por donde nos llegan los avisos de denuncias, con el nombre de la app o persona denunciada y el motivo.",
             "Tailscale, que transporta las conexiones hasta nuestro servidor. Van cifradas y no puede leerlas.",
             "No vendemos tus datos. Google, Telegram y Tailscale pueden tratar datos fuera del Espacio Económico Europeo, según sus políticas: https://policies.google.com/privacy https://telegram.org/privacy https://tailscale.com/privacy-policy"
