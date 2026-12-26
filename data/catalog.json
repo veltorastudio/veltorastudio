@@ -988,13 +988,33 @@
     "slug": "devtestbridge",
     "name": "DevTestBridge",
     "category": "aplicaciones",
-    "status": "Próximamente · En revisión de Google",
+    "status": "En pruebas en Google Play",
     "platform": "Android",
     "genre": "Herramienta para desarrolladores",
     "tagline": "Catorce días, doce testers, nada olvidado.",
     "summary": "Consigue testers para tu app ayudando a otros.",
     "description": "Intercambia pruebas con otros desarrolladores de Android: tú pruebas su app y ellos la tuya. Lleva la cuenta de los 14 días y te recuerda qué app toca abrir.",
-    "access_notice": "La prueba de DevTestBridge está en revisión en Google Play. Cuando se apruebe, aquí estarán los pasos para entrar.",
+    "access_notice": "La prueba ya está abierta en Google Play. Sigue los tres pasos en orden y con la misma cuenta de Google en todos.",
+    "test_steps": [
+      {
+        "title": "Únete al grupo",
+        "text": "Abre el grupo de Google con la cuenta que usas en Google Play y pulsa «Unirme al grupo».",
+        "label": "UNIRME AL GRUPO",
+        "url": "https://groups.google.com/g/devtestbridge-testers"
+      },
+      {
+        "title": "Acepta ser tester",
+        "text": "Con esa misma cuenta, acepta la invitación para probar la app. Si acabas de entrar en el grupo, puede tardar unos minutos en funcionar.",
+        "label": "ACEPTAR SER TESTER",
+        "url": "https://play.google.com/apps/testing/com.veltora.devtestbridge"
+      },
+      {
+        "title": "Descarga la app",
+        "text": "Instálala desde Google Play. Para ayudarnos, sigue como tester al menos 14 días seguidos y cuéntanos qué te parece.",
+        "label": "DESCARGAR LA APP",
+        "url": "https://play.google.com/store/apps/details?id=com.veltora.devtestbridge"
+      }
+    ],
     "cover": "devtestbridge-1.jpg",
     "thumb": "devtestbridge-icono.png",
     "features": [
