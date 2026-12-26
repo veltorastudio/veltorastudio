@@ -1020,7 +1020,7 @@
     "features": [
       {
         "title": "Tú pruebas, ellos prueban.",
-        "text": "Encuentra apps en el tablón, propón un intercambio y ayudaos mutuamente."
+        "text": "Encuentra apps en el tablón, propón un intercambio o hazte tester directamente."
       },
       {
         "title": "Los 14 días, a la vista.",
@@ -1028,7 +1028,7 @@
       },
       {
         "title": "Comparte tu enlace.",
-        "text": "Quien lo abre acepta la invitación y ve los pasos para entrar en la prueba."
+        "text": "Quien lo abre se hace tester o te propone un intercambio."
       }
     ],
     "screenshots": [
@@ -1055,7 +1055,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 25 de diciembre de 2026. Aplicación Android: com.veltora.devtestbridge.",
+            "Última actualización: 26 de diciembre de 2026. Aplicación Android: com.veltora.devtestbridge.",
             "La app la enseña también en inglés, portugués, francés y alemán."
           ]
         },
@@ -1097,7 +1097,7 @@
           "paragraphs": [
             "Quien ha iniciado sesión ve las apps del tablón, tu nombre de usuario, tu avatar y cuántas apps tienes en pruebas y terminadas.",
             "Quien abre un enlace de invitación tuyo ve el nombre de la app y tu nombre de usuario, aunque no tenga cuenta.",
-            "La persona con la que haces un intercambio ve además tus días, tus notas, la versión que tienes de su app, lo que cuentas de tus versiones nuevas y tus enlaces de grupo y de prueba.",
+            "Quien se hace tester de tu app, y quien tiene una app que tú pruebas, ve además tus días, tus notas, la versión que tienes de su app y lo que cuentas de tus versiones nuevas. Quien se hace tester de tu app ve también sus enlaces de grupo y de prueba; puede hacerlo cualquiera que haya iniciado sesión.",
             "Google, que muestra los anuncios, nos presta el correo de Asistencia y, si activas los avisos de mensajes y propuestas, los lleva a tu móvil. Para eso recibe ese identificador, el nombre de usuario de quien te escribe y el tipo de aviso, nunca el texto de las notas.",
             "Telegram, por donde nos llegan los avisos de denuncias, con el nombre de la app o persona denunciada y el motivo.",
             "Tailscale, que transporta las conexiones hasta nuestro servidor. Van cifradas y no puede leerlas.",
