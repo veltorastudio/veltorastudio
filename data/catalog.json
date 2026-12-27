@@ -2221,5 +2221,425 @@
       ]
     },
     "thumb": "potcanopy-mini.jpg"
+  },
+  {
+    "slug": "fuel-notebook",
+    "name": "Fuel Notebook",
+    "category": "aplicaciones",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Coche y gastos",
+    "tagline": "Lo que te cuesta el coche de verdad.",
+    "summary": "Un cuaderno para los gastos de tu coche.",
+    "description": "Apunta repostajes, revisiones y seguros con los datos del tique, y mira tu consumo real y lo que te cuesta cada kilómetro.",
+    "access_notice": "Estamos desarrollando Fuel Notebook. Todavía no está disponible para descargar.",
+    "cover": "fuel-notebook.jpg",
+    "thumb": "fuel-notebook-mini.jpg",
+    "features": [
+      {
+        "title": "Apuntar cuesta poco.",
+        "text": "Pon los kilómetros y dos datos del tique; el tercero sale solo."
+      },
+      {
+        "title": "Tu coche, como una carretera.",
+        "text": "Cada gasto es una parada en el camino, con su fecha y sus kilómetros."
+      },
+      {
+        "title": "Avisos a tiempo.",
+        "text": "Revisión, seguro, ITV o ruedas: por fecha, por kilómetros o por lo que llegue antes."
+      }
+    ],
+    "screenshots": [],
+    "support_subject": "Consulta sobre Fuel Notebook",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.fuelnotebook.",
+            "Aquí explicamos cómo se tratarán los datos al usar Fuel Notebook y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Fuel Notebook es una app de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "La app guarda en tu dispositivo lo que apuntas (vehículos, repostajes, gastos, kilómetros, fechas, notas y avisos), los ajustes y si has comprado Premium. Antes de un cambio grande, como traer una copia o borrar un vehículo, guarda también cómo estaba el cuaderno, para que puedas volver. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. La app no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Si guardas una copia o una tabla, tú eliges dónde se guarda y a quién se la das. El archivo lleva todo lo que has apuntado.",
+            "Puedes borrar apuntes, avisos y vehículos dentro de la app, o borrarlo todo desde los ajustes de Android o desinstalándola. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Avisos y permisos",
+          "paragraphs": [
+            "La app usa el permiso de notificaciones para recordarte los avisos que tú pones, y el de saber que el móvil se ha encendido para no perderlos al reiniciar. Los mira una vez al día, dentro del móvil. No recogen datos."
+          ]
+        },
+        {
+          "title": "4. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra banners de Google AdMob arriba y abajo. No aparecen mientras escribes.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, la app no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "5. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir usando la app. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro de la app. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "6. Compras",
+          "paragraphs": [
+            "Premium es opcional, se paga una sola vez y quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si lo has comprado y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "7. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión de la app, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado la app (qué parte del código falló, sin datos tuyos). No se envían tus vehículos, tus apuntes ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar la app. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "8. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "9. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "10. Menores",
+          "paragraphs": [
+            "Fuel Notebook está dirigida a personas que conducen o pagan los gastos de un vehículo. No está pensada para menores."
+          ]
+        },
+        {
+          "title": "11. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "stockroom-count",
+    "name": "Stockroom Count",
+    "category": "aplicaciones",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Casa y despensa",
+    "tagline": "Lo primero que caduca, delante.",
+    "summary": "Qué hay en casa y qué toca gastar antes.",
+    "description": "El inventario de tu casa: despensa, nevera, congelador, botiquín y limpieza. Al abrirlo ves primero lo que se acerca a su fecha.",
+    "access_notice": "Estamos desarrollando Stockroom Count. Todavía no está disponible para descargar.",
+    "cover": "stockroom-count.jpg",
+    "thumb": "stockroom-count-mini.jpg",
+    "features": [
+      {
+        "title": "Guarda la compra en un momento.",
+        "text": "Escanea el código de barras y escribe la fecha como viene en el envase."
+      },
+      {
+        "title": "Tu despensa, en baldas.",
+        "text": "Cada bote, lata o caja está en su sitio, y lo que se acaba deja su hueco."
+      },
+      {
+        "title": "La lista se hace sola.",
+        "text": "Di cuántos no quieres que falten y saldrán en la lista de la compra."
+      }
+    ],
+    "screenshots": [],
+    "support_subject": "Consulta sobre Stockroom Count",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.stockroomcount.",
+            "Aquí explicamos cómo se tratarán los datos al usar Stockroom Count y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Stockroom Count es una app de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "La app guarda en tu dispositivo lo que apuntas (sitios, productos, cantidades, fechas, códigos de barras, notas y lista de la compra), los ajustes y si has comprado Premium. Antes de un cambio grande, como traer una copia o borrar un sitio, guarda también cómo estaba todo, para que puedas volver. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. La app no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Si guardas una copia o una tabla, tú eliges dónde se guarda y a quién se la das. El archivo lleva todo lo que has apuntado.",
+            "Puedes borrar productos, sitios y listas dentro de la app, o borrarlo todo desde los ajustes de Android o desinstalándola. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Lector de códigos, avisos y permisos",
+          "paragraphs": [
+            "Para leer un código de barras se abre el lector de Google (ML Kit, de los servicios de Google Play). Él usa la cámara, no la app, y lee la imagen dentro del móvil: a la app solo le llega el número del código. Google indica que ese lector puede recoger información del dispositivo y de la aplicación, un identificador de la instalación, datos de rendimiento, configuración y errores, para diagnóstico y para saber cómo se usa. No buscamos los códigos en internet. Si prefieres no usar el lector, puedes escribirlo todo a mano.",
+            "La app usa el permiso de notificaciones para avisarte de lo que se acerca a su fecha, y el de saber que el móvil se ha encendido para no perder los avisos al reiniciar. Mira las fechas una vez al día, dentro del móvil. No recogen datos."
+          ],
+          "links": [
+            {
+              "label": "Lo que recoge ese lector",
+              "url": "https://developers.google.com/ml-kit/android-data-disclosure"
+            }
+          ]
+        },
+        {
+          "title": "4. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra banners de Google AdMob arriba y abajo. No aparecen mientras escribes.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, la app no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "5. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir usando la app. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro de la app. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "6. Compras",
+          "paragraphs": [
+            "Premium es opcional, se paga una sola vez y quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si lo has comprado y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "7. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión de la app, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado la app (qué parte del código falló, sin datos tuyos). No se envían tus productos, tus listas ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar la app. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "8. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "9. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "10. Menores",
+          "paragraphs": [
+            "Stockroom Count está dirigida a personas adultas que llevan una casa. No está pensada para menores."
+          ]
+        },
+        {
+          "title": "11. Lo que no es",
+          "paragraphs": [
+            "La app recuerda la fecha que pone el envase. No es una app médica ni de seguridad alimentaria: no dice si algo se puede comer o tomar, ni recuerda tomas."
+          ]
+        },
+        {
+          "title": "12. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "knock-tally",
+    "name": "Knock Tally",
+    "category": "aplicaciones",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Contador",
+    "tagline": "Cuenta con los nudillos.",
+    "summary": "Da dos golpes en la mesa y suma uno.",
+    "description": "Un contador para cuando tienes las manos ocupadas: deja el móvil en la mesa, da dos golpes con los nudillos y suma uno. Sirve para vueltas de punto, series de ejercicio o piezas.",
+    "access_notice": "Estamos desarrollando Knock Tally. Todavía no está disponible para descargar.",
+    "cover": "knock-tally.jpg",
+    "thumb": "knock-tally-mini.jpg",
+    "features": [
+      {
+        "title": "Toc-toc suma.",
+        "text": "Dos golpes suman y tres quitan el último, sin tocar la pantalla."
+      },
+      {
+        "title": "Aprende tu mesa.",
+        "text": "Le enseñas cómo suena con cinco toques y te dice si el golpe se nota bien."
+      },
+      {
+        "title": "Sin micrófono.",
+        "text": "Nota el golpe con el sensor de movimiento y todo se queda en tu móvil."
+      }
+    ],
+    "screenshots": [],
+    "support_subject": "Consulta sobre Knock Tally",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.knocktally.",
+            "Aquí explicamos cómo se tratarán los datos al usar Knock Tally y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Knock Tally es una app de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "La app guarda en tu dispositivo tus contadores (nombre, color, objetivo y demás ajustes), cada cuenta con su fecha y su hora, cómo se nota tu mesa (tres números) y si has comprado Premium. Antes de traer una copia guarda también cómo estaba todo, para que puedas volver. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. La app no solicita acceso a micrófono, cámara, contactos, fotos ni ubicación GPS.",
+            "Si guardas una copia o una tabla, tú eliges dónde se guarda y a quién se la das. El archivo lleva todo lo que has contado.",
+            "Puedes borrar contadores dentro de la app, o borrarlo todo desde los ajustes de Android o desinstalándola. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Sensor de movimiento, voz, avisos y permisos",
+          "paragraphs": [
+            "Para notar los golpes en la mesa, la app lee el sensor de movimiento (acelerómetro) mientras está abierta en la pantalla de contar o aprendiendo tu mesa. Las lecturas se usan al momento, dentro del móvil, y no se guardan ni se envían. La app no escucha ni graba sonido.",
+            "Si eliges que diga el número en voz alta, usa la voz que tiene instalada tu móvil, que funciona según la política de quien la hizo. Solo recibe el número.",
+            "La app usa el permiso de notificaciones para el aviso del día, si lo pones, y el de saber que el móvil se ha encendido para no perder los avisos al reiniciar. No recogen datos."
+          ]
+        },
+        {
+          "title": "4. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra banners de Google AdMob arriba y abajo. No aparecen mientras escribes ni mientras le enseñas la mesa.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, la app no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "5. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir usando la app. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro de la app. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "6. Compras",
+          "paragraphs": [
+            "Premium es opcional, se paga una sola vez y quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si lo has comprado y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "7. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión de la app, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado la app (qué parte del código falló, sin datos tuyos). No se envían tus contadores ni lo que has contado. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar la app. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "8. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "9. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "10. Menores",
+          "paragraphs": [
+            "Knock Tally está dirigida a personas adultas. No está pensada para menores."
+          ]
+        },
+        {
+          "title": "11. Lo que no es",
+          "paragraphs": [
+            "Es un contador. No es una app médica ni de entrenamiento: no mide tu cuerpo, no aconseja y no debe usarse para contar nada de lo que dependa la salud o la seguridad de alguien."
+          ]
+        },
+        {
+          "title": "12. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
   }
 ]

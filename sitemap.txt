@@ -34,3 +34,9 @@ https://veltorastudio.github.io/veltorastudio/aplicaciones/tickbraid/
 https://veltorastudio.github.io/veltorastudio/aplicaciones/tickbraid/privacidad/
 https://veltorastudio.github.io/veltorastudio/aplicaciones/potcanopy/
 https://veltorastudio.github.io/veltorastudio/aplicaciones/potcanopy/privacidad/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/fuel-notebook/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/fuel-notebook/privacidad/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/stockroom-count/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/stockroom-count/privacidad/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/knock-tally/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/knock-tally/privacidad/
