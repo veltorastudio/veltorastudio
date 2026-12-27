@@ -8,6 +8,16 @@ https://veltorastudio.github.io/veltorastudio/juegos/evopuzzle/cancelacion/
 https://veltorastudio.github.io/veltorastudio/juegos/evopuzzle/privacidad/
 https://veltorastudio.github.io/veltorastudio/juegos/ordena-el-armario/
 https://veltorastudio.github.io/veltorastudio/juegos/ordena-el-armario/privacidad/
+https://veltorastudio.github.io/veltorastudio/juegos/tramelody/
+https://veltorastudio.github.io/veltorastudio/juegos/tramelody/privacidad/
+https://veltorastudio.github.io/veltorastudio/juegos/barometown/
+https://veltorastudio.github.io/veltorastudio/juegos/barometown/privacidad/
+https://veltorastudio.github.io/veltorastudio/juegos/tide-lock/
+https://veltorastudio.github.io/veltorastudio/juegos/tide-lock/privacidad/
+https://veltorastudio.github.io/veltorastudio/juegos/fernlight/
+https://veltorastudio.github.io/veltorastudio/juegos/fernlight/privacidad/
+https://veltorastudio.github.io/veltorastudio/juegos/rillfall/
+https://veltorastudio.github.io/veltorastudio/juegos/rillfall/privacidad/
 https://veltorastudio.github.io/veltorastudio/juegos/moonlit-bakery-tycoon/
 https://veltorastudio.github.io/veltorastudio/juegos/moonlit-bakery-tycoon/privacidad/
 https://veltorastudio.github.io/veltorastudio/juegos/tick-tock-workshop/

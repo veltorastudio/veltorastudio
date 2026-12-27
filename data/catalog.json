@@ -411,53 +411,75 @@
     }
   },
   {
-    "slug": "moonlit-bakery-tycoon",
-    "name": "Moonlit Bakery Tycoon",
+    "slug": "tramelody",
+    "name": "Tramelody",
     "category": "juegos",
     "status": "Próximamente · En desarrollo",
     "platform": "Android",
-    "genre": "Gestión y puzles",
-    "tagline": "Una panadería que trabaja a la luz de la luna.",
-    "summary": "Hornea de noche y llena las cajas del desayuno.",
-    "description": "Dirige una panadería nocturna: amasa, hornea, contrata ayudantes y prepara las cajas de reparto antes de que amanezca.",
-    "access_notice": "Estamos desarrollando Moonlit Bakery Tycoon. Todavía no está disponible para descargar.",
-    "cover": "moonlit-bakery-tycoon.jpg",
+    "genre": "Puzles y música",
+    "tagline": "Dibuja la línea y suena la melodía.",
+    "summary": "Dibuja la línea del tranvía y haz sonar la ciudad.",
+    "description": "Es de noche y en cada calle hay músicos esperando al tranvía. Dibuja la vía con el dedo para pasar por cada uno justo cuando le toca. Cuando la línea se cierra, la oyes: esa es la música que has dibujado.",
+    "access_notice": "Estamos desarrollando Tramelody. Todavía no está disponible para descargar.",
+    "cover": "tramelody.jpg",
+    "thumb": "tramelody-mini.jpg",
     "features": [
       {
-        "title": "Tu obrador, a tu manera.",
-        "text": "Mejora el amasado, abre hornos nuevos y descubre recetas."
+        "title": "Cada casilla es un tiempo.",
+        "text": "Si llegas pronto, da un rodeo. Si llegas tarde, busca un atajo."
       },
       {
-        "title": "Cada caja es un puzle.",
-        "text": "Lee las flechas de cada sello, elige el molde y gíralo hasta que encaje."
+        "title": "Diez niveles, una canción.",
+        "text": "Cada nivel añade una voz, y al terminar hay concierto en la plaza."
       },
       {
-        "title": "La masa no se detiene.",
-        "text": "Tus ayudantes siguen produciendo un tiempo mientras no estás."
+        "title": "Tu propio estudio.",
+        "text": "Escribe tus canciones y estrena tranvías para recorrer la ciudad."
       }
     ],
-    "screenshots": [],
-    "support_subject": "Consulta sobre Moonlit Bakery Tycoon",
+    "screenshots": [
+      {
+        "file": "tramelody-1.jpg",
+        "alt": "Nivel de Tramelody: una vía de tranvía pasa por varios animales músicos.",
+        "caption": "Dibuja la vía y pasa por cada músico a su tiempo."
+      },
+      {
+        "file": "tramelody-2.jpg",
+        "alt": "Nivel de Tramelody con una vía larga que cruza un puente.",
+        "caption": "Puentes y túneles para volver sobre tus pasos."
+      },
+      {
+        "file": "tramelody-3.jpg",
+        "alt": "Nivel nevado de Tramelody con dos vías de distinto color.",
+        "caption": "Dos tranvías a la vez, cada uno con su partitura."
+      },
+      {
+        "file": "tramelody-4.jpg",
+        "alt": "Mapa de Tramelody con calles de casas numeradas y sus estrellas.",
+        "caption": "La ciudad se ilumina canción a canción."
+      }
+    ],
+    "support_subject": "Consulta sobre Tramelody",
     "documents": {
       "privacy": [
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.moonlitbakerytycoon.",
-            "Aquí explicamos cómo se tratarán los datos al usar Moonlit Bakery Tycoon y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.tramelody.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Tramelody y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
         {
           "title": "1. Responsable y contacto",
           "paragraphs": [
-            "Moonlit Bakery Tycoon es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Tramelody es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
             "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
           ]
         },
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "El juego guarda en tu dispositivo las monedas, el progreso, los ajustes, la hora de la última partida y si tienes Premium. También guarda los errores técnicos que detecta, por si decides escribir a la asistencia.",
+            "El juego guarda en tu dispositivo el progreso, las estrellas, las fichas, las plazas, los tranvías, los días que has hecho el reto diario, las canciones que escribes en el estudio, los ajustes, si tienes Premium y los identificadores de tus compras de fichas, para no abonarlas dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
             "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
             "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
           ]
@@ -465,7 +487,7 @@
         {
           "title": "3. Anuncios",
           "paragraphs": [
-            "La versión gratuita muestra anuncios de Google AdMob: banners, anuncios a pantalla completa en las pausas del juego y anuncios voluntarios que dan monedas.",
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
             "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
             "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
           ],
@@ -484,19 +506,739 @@
           "title": "4. Consentimiento",
           "paragraphs": [
             "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
-            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
           ]
         },
         {
           "title": "5. Compras",
           "paragraphs": [
-            "Premium es opcional: una compra única que quita los anuncios. También se pueden comprar paquetes de monedas. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo. También guarda en tu dispositivo el identificador de cada compra de monedas, para no sumarla dos veces."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de fichas, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
           ]
         },
         {
           "title": "6. Asistencia",
           "paragraphs": [
-            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros que incluye la versión, el modelo y el idioma del móvil, la versión de Android y los errores técnicos detectados, y puedes añadir hasta 3 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus fichas, tus canciones, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Tramelody está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "barometown",
+    "name": "Barometown",
+    "category": "juegos",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Puzles",
+    "tagline": "Hoy el tiempo lo haces tú.",
+    "summary": "Coloca soles y borrascas y contenta a los vecinos.",
+    "description": "En esta isla uno quiere sol y otro quiere lluvia, y viven puerta con puerta. Coloca soles y borrascas, mira qué tiempo sale donde se juntan y deja contentos a todos los vecinos.",
+    "access_notice": "Estamos desarrollando Barometown. Todavía no está disponible para descargar.",
+    "cover": "barometown.jpg",
+    "thumb": "barometown-mini.jpg",
+    "features": [
+      {
+        "title": "El tiempo se mezcla.",
+        "text": "Sol y lluvia dan arcoíris, dos soles dan calor y dos borrascas dan tormenta."
+      },
+      {
+        "title": "El viento también juega.",
+        "text": "Seca la ropa, hace volar la cometa y lleva los globos."
+      },
+      {
+        "title": "Diez pueblos por arreglar.",
+        "text": "Cada isla que terminas te manda su postal."
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "barometown-1.jpg",
+        "alt": "Isla de Barometown con un sol, una nube y varios arcoíris.",
+        "caption": "Arrastra soles y nubes hasta la isla."
+      },
+      {
+        "file": "barometown-2.jpg",
+        "alt": "Isla de Barometown con globos que siguen el camino del viento.",
+        "caption": "El viento lleva los globos a su sitio."
+      },
+      {
+        "file": "barometown-3.jpg",
+        "alt": "Nivel de Barometown con dos botones, Mañana y Tarde.",
+        "caption": "Islas con mañana y tarde."
+      },
+      {
+        "file": "barometown-4.jpg",
+        "alt": "Lista de islas de Barometown con sus niveles y estrellas.",
+        "caption": "Cada isla, con sus diez niveles."
+      }
+    ],
+    "support_subject": "Consulta sobre Barometown",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.barometown.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Barometown y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Barometown es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo el progreso, las estrellas, los sellos, las obras de los pueblos, los sombreros, los días que has hecho el parte del día, los ajustes, si tienes Premium y los identificadores de tus compras de sellos, para no abonarlos dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de sellos, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus sellos, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Barometown está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tide-lock",
+    "name": "Tide Lock",
+    "category": "juegos",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Puzles",
+    "tagline": "Tú mandas en el agua.",
+    "summary": "Abre compuertas y lleva cada barco a casa.",
+    "description": "Un canal, unas cuantas compuertas y un barco que quiere llegar a casa. Abre y cierra compuertas para subir o bajar el agua, y lleva cada barco a su cobertizo con los menos giros posibles.",
+    "access_notice": "Estamos desarrollando Tide Lock. Todavía no está disponible para descargar.",
+    "cover": "tide-lock.jpg",
+    "thumb": "tide-lock-mini.jpg",
+    "features": [
+      {
+        "title": "El agua se iguala.",
+        "text": "Al abrir una compuerta, los tramos que quedan unidos se ponen al mismo nivel."
+      },
+      {
+        "title": "Mira antes de girar.",
+        "text": "Deja el dedo en un volante y verás dónde quedará el agua."
+      },
+      {
+        "title": "Un mural por completar.",
+        "text": "Cada nivel pinta un azulejo, y con tres estrellas sale en color."
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "tide-lock-1.jpg",
+        "alt": "Canal de Tide Lock con cuatro compuertas, dos barcos y un cobertizo.",
+        "caption": "Varios barcos y un solo canal."
+      },
+      {
+        "file": "tide-lock-2.jpg",
+        "alt": "Nivel avanzado de Tide Lock con mar, compuertas y una tubería.",
+        "caption": "Mareas, puentes, nidos y tuberías."
+      },
+      {
+        "file": "tide-lock-3.jpg",
+        "alt": "Murales de azulejos de Tide Lock, uno terminado y otro a medias.",
+        "caption": "Cada nivel pinta un azulejo del mural."
+      }
+    ],
+    "support_subject": "Consulta sobre Tide Lock",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.tidelock.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Tide Lock y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Tide Lock es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo el progreso, las estrellas, los florines, las cenefas, las pinturas, las banderas, los canales a medias, los días que has hecho el canal del día y la travesía, los ajustes, si tienes Premium y los identificadores de tus compras de florines, para no abonarlos dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de florines, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus florines, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Tide Lock está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "fernlight",
+    "name": "Fernlight",
+    "category": "juegos",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Puzles",
+    "tagline": "Copias azules hechas con el sol.",
+    "summary": "Pon hojas sobre papel azul y deja que dé el sol.",
+    "description": "Pon unas hojas sobre un papel azul y sácalo al sol: lo que queda tapado se queda claro y lo demás se tiñe. Así se copiaban plantas hace casi dos siglos, y así se juega a Fernlight.",
+    "access_notice": "Estamos desarrollando Fernlight. Todavía no está disponible para descargar.",
+    "cover": "fernlight.jpg",
+    "thumb": "fernlight-mini.jpg",
+    "features": [
+      {
+        "title": "Los tonos se suman.",
+        "text": "Cambia las hojas de sitio, da otro sol y acércate al modelo."
+      },
+      {
+        "title": "Un herbario que crece.",
+        "text": "Con cada copia crece un poco la planta de tu lámina."
+      },
+      {
+        "title": "Sin prisa.",
+        "text": "No hay reloj ni vidas, y puedes deshacer todo lo que quieras."
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "fernlight-1.jpg",
+        "alt": "Papel azul de Fernlight con hojas encima y el modelo al lado.",
+        "caption": "Tapa el papel como en el modelo."
+      },
+      {
+        "file": "fernlight-2.jpg",
+        "alt": "Copia de Fernlight con varios tonos de azul.",
+        "caption": "Cada sol añade un tono."
+      },
+      {
+        "file": "fernlight-3.jpg",
+        "alt": "Copia terminada de Fernlight, con sus estrellas.",
+        "caption": "La copia, igual que el modelo."
+      }
+    ],
+    "support_subject": "Consulta sobre Fernlight",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.fernlight.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Fernlight y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Fernlight es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo el progreso, las estrellas, los pétalos, los marcos, las tintas, las mesas, las copias a medias, los días que has hecho la copia del día y el paseo, los ajustes, si tienes Premium y los identificadores de tus compras de pétalos, para no abonarlos dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de pétalos, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus pétalos, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Fernlight está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "rillfall",
+    "name": "Rillfall",
+    "category": "juegos",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Puzles",
+    "tagline": "Agua, bambú y buena puntería.",
+    "summary": "Vuelca los tubos de bambú y llena cada pila justo.",
+    "description": "Un jardín en miniatura, unos caños y varios tubos de bambú. Cada tubo guarda el agua hasta que no puede más, y entonces la suelta de golpe. Consigue que cada pila de piedra acabe justo en su raya.",
+    "access_notice": "Estamos desarrollando Rillfall. Todavía no está disponible para descargar.",
+    "cover": "rillfall.jpg",
+    "thumb": "rillfall-mini.jpg",
+    "features": [
+      {
+        "title": "Cada tubo tiene su número.",
+        "text": "Al llegar a él vuelca hacia el lado al que mira."
+      },
+      {
+        "title": "Mira por dónde irá.",
+        "text": "Deja el dedo en un caño y el juego te enseña el camino del agua."
+      },
+      {
+        "title": "Un bonsái por jardín.",
+        "text": "Crece con cada nivel, y al terminar enciendes sus farolillos."
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "rillfall-1.jpg",
+        "alt": "Nivel de Rillfall con distintas piezas.",
+        "caption": "Balancines, tejas, cuencos y hasta una rana."
+      },
+      {
+        "file": "rillfall-2.jpg",
+        "alt": "Lista de jardines de Rillfall.",
+        "caption": "Diez lugares, del patio de musgo a la nieve."
+      },
+      {
+        "file": "rillfall-3.jpg",
+        "alt": "Nivel de Rillfall superado, con sus estrellas.",
+        "caption": "Cada pila, justo hasta la raya."
+      }
+    ],
+    "support_subject": "Consulta sobre Rillfall",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.rillfall.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Rillfall y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Rillfall es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo el progreso, las estrellas, los guijarros, los farolillos, los bambús, las pilas, los jardines a medias, los días que has hecho el jardín del día y la ronda, los ajustes, si tienes Premium y los identificadores de tus compras de guijarros, para no abonarlos dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de guijarros, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus guijarros, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Rillfall está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "moonlit-bakery-tycoon",
+    "name": "Moonlit Bakery Tycoon",
+    "category": "juegos",
+    "status": "Próximamente · En desarrollo",
+    "platform": "Android",
+    "genre": "Puzles y gestión",
+    "tagline": "Una panadería que trabaja a la luz de la luna.",
+    "summary": "Cada pan que entra en el horno empuja a los demás.",
+    "description": "Son las tres de la madrugada y el barrio quiere pan. Lo que entra en el horno empuja a lo que ya está dentro, y con cada empujón todo se tuesta un poco. Saca cada pan justo en su punto.",
+    "access_notice": "Estamos desarrollando Moonlit Bakery Tycoon. Todavía no está disponible para descargar.",
+    "cover": "moonlit-bakery-tycoon.jpg",
+    "thumb": "moonlit-bakery-tycoon-mini.jpg",
+    "features": [
+      {
+        "title": "Piensa el orden.",
+        "text": "Con el dedo puesto ves cómo quedaría todo, y se empuja al soltar."
+      },
+      {
+        "title": "Una receta cada diez niveles.",
+        "text": "Hogazas, cruasanes, roscas… y un vecino que pide cada una."
+      },
+      {
+        "title": "Tu panadería sigue abierta.",
+        "text": "Lo que aprendes a hornear se vende mientras no juegas."
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "moonlit-bakery-tycoon-1.jpg",
+        "alt": "Horno de Moonlit Bakery Tycoon con varios panes y sus números.",
+        "caption": "Cada empujón es un punto de fuego."
+      },
+      {
+        "file": "moonlit-bakery-tycoon-2.jpg",
+        "alt": "Nivel de Moonlit Bakery Tycoon con casillas de luna.",
+        "caption": "Un rayo de luna enfría lo que se ha pasado."
+      },
+      {
+        "file": "moonlit-bakery-tycoon-3.jpg",
+        "alt": "Receta nueva de Moonlit Bakery Tycoon: un cruasán.",
+        "caption": "Cada receta tiene su vecino."
+      },
+      {
+        "file": "moonlit-bakery-tycoon-4.jpg",
+        "alt": "Recetario de Moonlit Bakery Tycoon con niveles y estrellas.",
+        "caption": "Tu recetario, de diez en diez."
+      }
+    ],
+    "support_subject": "Consulta sobre Moonlit Bakery Tycoon",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.moonlitbakerytycoon.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Moonlit Bakery Tycoon y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Moonlit Bakery Tycoon es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo el progreso, las estrellas, las galletas, las mejoras de la panadería, los colores del horno, los días que has hecho la hornada del día, la hora a la que recogiste las galletas de la vitrina, los ajustes, si tienes Premium y los identificadores de tus compras de galletas, para no abonarlas dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras",
+          "paragraphs": [
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de galletas, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus galletas, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
             "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
           ]
         },
@@ -541,35 +1283,57 @@
     "category": "juegos",
     "status": "Próximamente · En desarrollo",
     "platform": "Android",
-    "genre": "Gestión",
+    "genre": "Puzles",
     "tagline": "Devuelve la vida a relojes antiguos.",
-    "summary": "Restaura relojes antiguos en tu propio taller.",
-    "description": "Abre un taller de relojería, restaura piezas antiguas y completa una vitrina de coleccionista. El taller sigue ganando monedas un tiempo aunque no estés.",
+    "summary": "Coloca ruedas dentadas y arregla relojes.",
+    "description": "Te traen un reloj que no anda y un puñado de ruedas dentadas. Colócalas en la placa para llevar el giro hasta las agujas, cada una a su velocidad y en su sentido, y el reloj volverá a dar la hora.",
     "access_notice": "Estamos desarrollando Tick Tock Workshop. Todavía no está disponible para descargar.",
     "cover": "tick-tock-workshop.jpg",
+    "thumb": "tick-tock-workshop-mini.jpg",
     "features": [
       {
-        "title": "Herramientas que se notan.",
-        "text": "Mejora tus herramientas, la lupa y el banco de trabajo."
+        "title": "Si se tocan, giran.",
+        "text": "Las ruedas grandes van despacio, las pequeñas deprisa y cada una al revés que su vecina."
       },
       {
-        "title": "Un equipo de aprendices.",
-        "text": "Contrátalos y sube su nivel para que el taller no pare."
+        "title": "Relojes con historia.",
+        "text": "Cada diez niveles terminas uno, y cada cual llega con su dueño."
       },
       {
-        "title": "Una vitrina por completar.",
-        "text": "Quince relojes de colección, y cada uno aumenta lo que ganas."
+        "title": "El taller sigue en marcha.",
+        "text": "Los relojes arreglados marcan la hora y ganan coronas mientras no juegas."
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "file": "tick-tock-workshop-1.jpg",
+        "alt": "Placa de Tick Tock Workshop con dos ruedas dentadas y dos agujas.",
+        "caption": "Encuentra la rueda que falta."
+      },
+      {
+        "file": "tick-tock-workshop-2.jpg",
+        "alt": "Nivel de Tick Tock Workshop con ruedas unas encima de otras.",
+        "caption": "Ruedas en dos pisos y correas."
+      },
+      {
+        "file": "tick-tock-workshop-3.jpg",
+        "alt": "Reloj de cuco arreglado en Tick Tock Workshop.",
+        "caption": "Cada reloj tiene dueño y algo que contar."
+      },
+      {
+        "file": "tick-tock-workshop-4.jpg",
+        "alt": "Lista de relojes de Tick Tock Workshop con niveles y estrellas.",
+        "caption": "Cada diez niveles, un reloj."
+      }
+    ],
     "support_subject": "Consulta sobre Tick Tock Workshop",
     "documents": {
       "privacy": [
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.ticktockworkshop.",
-            "Aquí explicamos cómo se tratarán los datos al usar Tick Tock Workshop y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.ticktockworkshop.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Tick Tock Workshop y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
         {
@@ -582,7 +1346,7 @@
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "El juego guarda en tu dispositivo las monedas, el progreso, los ajustes, la hora de la última partida y si tienes Premium. También guarda los errores técnicos que detecta, por si decides escribir a la asistencia.",
+            "El juego guarda en tu dispositivo el progreso, las estrellas, las coronas, las mejoras del taller, los juegos de ruedas, los días que has hecho el encargo del día, la hora a la que recogiste las coronas del taller, los ajustes, si tienes Premium y los identificadores de tus compras de coronas, para no abonarlas dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
             "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
             "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
           ]
@@ -590,7 +1354,7 @@
         {
           "title": "3. Anuncios",
           "paragraphs": [
-            "La versión gratuita muestra anuncios de Google AdMob: banners, anuncios a pantalla completa en las pausas del juego y anuncios voluntarios que dan monedas.",
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
             "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
             "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
           ],
@@ -609,19 +1373,19 @@
           "title": "4. Consentimiento",
           "paragraphs": [
             "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
-            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
           ]
         },
         {
           "title": "5. Compras",
           "paragraphs": [
-            "Premium es opcional: una compra única que quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de coronas, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
           ]
         },
         {
           "title": "6. Asistencia",
           "paragraphs": [
-            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego. No se envían tus monedas, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus coronas, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
             "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
           ]
         },
@@ -667,34 +1431,56 @@
     "status": "Próximamente · En desarrollo",
     "platform": "Android",
     "genre": "Puzles",
-    "tagline": "Devuelve la luz a cada calle.",
-    "summary": "Reparte la corriente y enciende el barrio.",
-    "description": "Un juego de puzles eléctricos: tiende el cable desde la toma, reparte la potencia y devuelve la luz a las calles del barrio.",
+    "tagline": "Todos quieren enchufarse y solo hay un cable.",
+    "summary": "Reparte las máquinas y que no salte la luz.",
+    "description": "El horno, la lavadora, la cafetera, el karaoke… El callejón abre y todos quieren enchufarse. Busca una hora de la noche para cada máquina sin pasarte de lo que aguanta el cable, y la calle se encenderá.",
     "access_notice": "Estamos desarrollando Plug Alley. Todavía no está disponible para descargar.",
     "cover": "plug-alley.jpg",
+    "thumb": "plug-alley-mini.jpg",
     "features": [
       {
-        "title": "El cable cuenta.",
-        "text": "Busca el recorrido más corto y evita las zonas húmedas."
+        "title": "Lo que gasta, se ve.",
+        "text": "Cada máquina enciende sus ventanas, unas encima de otras."
       },
       {
-        "title": "Cuidado con el calor.",
-        "text": "Reparte la potencia para no sobrecargar ningún tramo."
+        "title": "Prueba sin miedo.",
+        "text": "Si salta la luz, el juego te dice a qué hora y por cuánto."
       },
       {
-        "title": "Sin prisa.",
-        "text": "Deshacer es gratis: prueba hasta dar con la solución."
+        "title": "Un callejón que crece.",
+        "text": "Cada diez noches abre una tienda nueva, con su dueño."
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "file": "plug-alley-1.jpg",
+        "alt": "Noche de Plug Alley con máquinas repartidas por horas bajo la línea del cable.",
+        "caption": "Busca la hora de cada máquina."
+      },
+      {
+        "file": "plug-alley-2.jpg",
+        "alt": "Nivel avanzado de Plug Alley con baterías y horas especiales.",
+        "caption": "Baterías, farolas y cortes de luz."
+      },
+      {
+        "file": "plug-alley-3.jpg",
+        "alt": "Tienda nueva de Plug Alley con su dueña.",
+        "caption": "Cada tienda, con su dueño."
+      },
+      {
+        "file": "plug-alley-4.jpg",
+        "alt": "Lista de locales de Plug Alley con niveles y estrellas.",
+        "caption": "Cada diez noches abre una tienda."
+      }
+    ],
     "support_subject": "Consulta sobre Plug Alley",
     "documents": {
       "privacy": [
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.plugalley.",
-            "Aquí explicamos cómo se tratarán los datos al usar Plug Alley y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.plugalley.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Plug Alley y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
         {
@@ -707,7 +1493,7 @@
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "El juego guarda en tu dispositivo el progreso, las estrellas, las monedas, los ajustes y si tienes Premium. También guarda los errores técnicos que detecta, por si decides escribir a la asistencia.",
+            "El juego guarda en tu dispositivo el progreso, las estrellas, las chispas, las mejoras de tu callejón, las formas de las ventanas, los días que has hecho la noche del día, la hora a la que recogiste las chispas de las tiendas, los ajustes, si tienes Premium y los identificadores de tus compras de chispas, para no abonarlas dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
             "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
             "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
           ]
@@ -715,7 +1501,7 @@
         {
           "title": "3. Anuncios",
           "paragraphs": [
-            "La versión gratuita muestra anuncios de Google AdMob: banners, anuncios a pantalla completa en las pausas del juego y anuncios voluntarios que dan monedas.",
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
             "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
             "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
           ],
@@ -734,19 +1520,19 @@
           "title": "4. Consentimiento",
           "paragraphs": [
             "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
-            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
           ]
         },
         {
           "title": "5. Compras",
           "paragraphs": [
-            "Premium es opcional: una compra única que quita los anuncios. También se pueden comprar paquetes de monedas. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo. También guarda en tu dispositivo el identificador de cada compra de monedas, para no sumarla dos veces."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de chispas, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
           ]
         },
         {
           "title": "6. Asistencia",
           "paragraphs": [
-            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros que incluye la versión, el modelo y el idioma del móvil, la versión de Android y los errores técnicos detectados, y puedes añadir hasta 3 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus chispas, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
             "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
           ]
         },
@@ -783,8 +1569,7 @@
           ]
         }
       ]
-    },
-    "thumb": "plug-alley-mini.jpg"
+    }
   },
   {
     "slug": "knot-harbor",
@@ -794,33 +1579,50 @@
     "platform": "Android",
     "genre": "Puzles",
     "tagline": "Amarra un puerto a la marea.",
-    "summary": "Amarra cada barco para que aguante la marea.",
-    "description": "Un puerto pesquero despierta tras la tormenta. Elige cómo amarrar cada barco para que los cabos aguanten con la marea baja y con la alta.",
+    "summary": "Ata cada barco una vez y que aguante la marea.",
+    "description": "Baja la marea y los barcos quedan aquí. Sube, y se van para allá. Solo puedes atarlos una vez: tiende los cabos para que todos aguanten cuando cambie el agua.",
     "access_notice": "Estamos desarrollando Knot Harbor. Todavía no está disponible para descargar.",
     "cover": "knot-harbor.jpg",
+    "thumb": "knot-harbor-mini.jpg",
     "features": [
       {
-        "title": "La marea manda.",
-        "text": "Muévela a mano y mira qué cabos se aflojan o se tensan."
+        "title": "Mira antes de atar.",
+        "text": "Los puntos enseñan adónde llevará el agua a cada barco."
       },
       {
         "title": "Cabos sin cruces.",
-        "text": "Encuentra el amarre que sujeta el barco sin que los cabos se crucen."
+        "text": "Un cabo se suelta si se queda corto, si cruza a otro o si roza con algo."
       },
       {
-        "title": "A tu ritmo.",
-        "text": "Deshacer es gratis y las ayudas son opcionales."
+        "title": "Tu puerto crece.",
+        "text": "Los barcos que amarras se quedan, cada uno con su patrón."
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "file": "knot-harbor-1.jpg",
+        "alt": "Puerto de Knot Harbor con barcos atados a los norays.",
+        "caption": "Tiende los cabos hasta los norays."
+      },
+      {
+        "file": "knot-harbor-2.jpg",
+        "alt": "El mismo puerto de Knot Harbor con la marea alta.",
+        "caption": "Que aguanten cuando suba el agua."
+      },
+      {
+        "file": "knot-harbor-3.jpg",
+        "alt": "Barco nuevo de Knot Harbor: una goleta de vela.",
+        "caption": "Cada barco tiene su patrón."
+      }
+    ],
     "support_subject": "Consulta sobre Knot Harbor",
     "documents": {
       "privacy": [
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.knotharbor.",
-            "Aquí explicamos cómo se tratarán los datos al usar Knot Harbor y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+            "Última actualización: 27 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.knotharbor.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Knot Harbor y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
         {
@@ -833,7 +1635,7 @@
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "El juego guarda en tu dispositivo el progreso, las monedas, los ajustes, las mejoras, las fechas del reto diario y si tienes Premium.",
+            "El juego guarda en tu dispositivo el progreso, las estrellas, las conchas, las mejoras de tu puerto, los colores de los cabos, los días que has hecho el puerto del día, la hora a la que recogiste las conchas de los barcos, los ajustes, si tienes Premium y los identificadores de tus compras de conchas, para no abonarlas dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
             "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
             "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
           ]
@@ -841,7 +1643,7 @@
         {
           "title": "3. Anuncios",
           "paragraphs": [
-            "La versión gratuita muestra anuncios de Google AdMob: banners, anuncios a pantalla completa en las pausas del juego y anuncios voluntarios que dan monedas.",
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
             "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
             "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
           ],
@@ -860,19 +1662,19 @@
           "title": "4. Consentimiento",
           "paragraphs": [
             "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
-            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en los ajustes del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
           ]
         },
         {
           "title": "5. Compras",
           "paragraphs": [
-            "Premium es opcional: una compra única que quita los anuncios. También se pueden comprar paquetes de monedas. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo. También guarda en tu dispositivo el identificador de cada compra de monedas, para no sumarla dos veces."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de conchas, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
           ]
         },
         {
           "title": "6. Asistencia",
           "paragraphs": [
-            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros, y puedes añadir hasta 5 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus conchas, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
             "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
           ]
         },
