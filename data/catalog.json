@@ -1301,13 +1301,33 @@
     "slug": "tick-tock-workshop",
     "name": "Tick Tock Workshop",
     "category": "juegos",
-    "status": "Próximamente · En desarrollo",
+    "status": "En pruebas en Google Play",
     "platform": "Android",
     "genre": "Puzles",
     "tagline": "Devuelve la vida a relojes antiguos.",
     "summary": "Coloca ruedas dentadas y arregla relojes.",
     "description": "Te traen un reloj que no anda y un puñado de ruedas dentadas. Colócalas en la placa para llevar el giro hasta las agujas, cada una a su velocidad y en su sentido, y el reloj volverá a dar la hora.",
-    "access_notice": "Estamos desarrollando Tick Tock Workshop. Todavía no está disponible para descargar.",
+    "access_notice": "La prueba ya está abierta en Google Play. Sigue los tres pasos en orden y con la misma cuenta de Google en todos.",
+    "test_steps": [
+      {
+        "title": "Únete al grupo",
+        "text": "Abre el grupo de Google con la cuenta que usas en Google Play y pulsa «Unirme al grupo».",
+        "label": "UNIRME AL GRUPO",
+        "url": "https://groups.google.com/g/tick-tock-workshop-testers"
+      },
+      {
+        "title": "Acepta ser tester",
+        "text": "Con esa misma cuenta, acepta la invitación para probar el juego. Si acabas de entrar en el grupo, puede tardar unos minutos en funcionar.",
+        "label": "ACEPTAR SER TESTER",
+        "url": "https://play.google.com/apps/testing/com.veltora.ticktockworkshop"
+      },
+      {
+        "title": "Descarga el juego",
+        "text": "Instálalo desde Google Play. Para ayudarnos, sigue como tester al menos 14 días seguidos y cuéntanos qué te parece.",
+        "label": "DESCARGAR EL JUEGO",
+        "url": "https://play.google.com/store/apps/details?id=com.veltora.ticktockworkshop"
+      }
+    ],
     "cover": "tick-tock-workshop.jpg",
     "thumb": "tick-tock-workshop-mini.jpg",
     "features": [
@@ -1448,13 +1468,33 @@
     "slug": "plug-alley",
     "name": "Plug Alley",
     "category": "juegos",
-    "status": "Próximamente · En desarrollo",
+    "status": "En pruebas en Google Play",
     "platform": "Android",
     "genre": "Puzles",
     "tagline": "Todos quieren enchufarse y solo hay un cable.",
     "summary": "Reparte las máquinas y que no salte la luz.",
     "description": "El horno, la lavadora, la cafetera, el karaoke… El callejón abre y todos quieren enchufarse. Busca una hora de la noche para cada máquina sin pasarte de lo que aguanta el cable, y la calle se encenderá.",
-    "access_notice": "Estamos desarrollando Plug Alley. Todavía no está disponible para descargar.",
+    "access_notice": "La prueba ya está abierta en Google Play. Sigue los tres pasos en orden y con la misma cuenta de Google en todos.",
+    "test_steps": [
+      {
+        "title": "Únete al grupo",
+        "text": "Abre el grupo de Google con la cuenta que usas en Google Play y pulsa «Unirme al grupo».",
+        "label": "UNIRME AL GRUPO",
+        "url": "https://groups.google.com/g/plug-alley-testers"
+      },
+      {
+        "title": "Acepta ser tester",
+        "text": "Con esa misma cuenta, acepta la invitación para probar el juego. Si acabas de entrar en el grupo, puede tardar unos minutos en funcionar.",
+        "label": "ACEPTAR SER TESTER",
+        "url": "https://play.google.com/apps/testing/com.veltora.plugalley"
+      },
+      {
+        "title": "Descarga el juego",
+        "text": "Instálalo desde Google Play. Para ayudarnos, sigue como tester al menos 14 días seguidos y cuéntanos qué te parece.",
+        "label": "DESCARGAR EL JUEGO",
+        "url": "https://play.google.com/store/apps/details?id=com.veltora.plugalley"
+      }
+    ],
     "cover": "plug-alley.jpg",
     "thumb": "plug-alley-mini.jpg",
     "features": [
