@@ -318,7 +318,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 22 de diciembre de 2026. Aplicación Android: com.veltora.ordenaelarmario.",
+            "Última actualización: 29 de diciembre de 2026. Aplicación Android: com.veltora.ordenaelarmario.",
             "Aquí explicamos cómo se tratan los datos al jugar a Ordena el Armario (en inglés, Sort the Wardrobe) y al escribir a la asistencia."
           ]
         },
@@ -332,15 +332,15 @@
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "El juego guarda en tu dispositivo el progreso, las estrellas, las monedas, la partida en curso, los ajustes y si tienes Premium. Veltora Studio no recibe estos datos.",
-            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "El juego guarda en tu dispositivo el progreso, las estrellas, las monedas, los botones, la partida en curso, el aspecto y las prendas de tu personaje, los días que has hecho el encargo diario, los ajustes, si tienes Premium y los identificadores de tus compras de botones, para no abonarlas dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. El personaje es un dibujo que eliges tú: no usa fotos ni datos reales. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
             "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
           ]
         },
         {
           "title": "3. Anuncios",
           "paragraphs": [
-            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios que dan monedas.",
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios que dan monedas o botones.",
             "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
             "Con Premium activo, el juego no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
           ],
@@ -365,13 +365,13 @@
         {
           "title": "5. Compras",
           "paragraphs": [
-            "Premium es opcional y quita los anuncios: hasta la versión 1.1 es una compra única y desde la 1.2 es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play si tienes Premium y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios: hasta la versión 1.1 es una compra única y desde la 1.2 es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. Desde la versión 1.3 también se venden paquetes de botones, que solo sirven para comprar prendas dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
           ]
         },
         {
           "title": "6. Asistencia",
           "paragraphs": [
-            "Desde la versión 1.2 puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus monedas, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Desde la versión 1.2 puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, el modelo y el idioma del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus monedas, tus botones, tu personaje, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
             "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
           ]
         },
