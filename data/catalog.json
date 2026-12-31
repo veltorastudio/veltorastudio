@@ -2055,7 +2055,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.tickbraid.",
+            "Última actualización: 31 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.tickbraid.",
             "Aquí explicamos cómo se tratarán los datos al usar Tickbraid y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
@@ -2084,7 +2084,7 @@
         {
           "title": "4. Anuncios",
           "paragraphs": [
-            "La versión gratuita muestra anuncios de Google AdMob: banners y, a veces, anuncios a pantalla completa o voluntarios.",
+            "La versión gratuita muestra anuncios de Google AdMob: solo banners.",
             "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
             "Con Premium activo, la app no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
           ],
@@ -2115,7 +2115,8 @@
         {
           "title": "7. Asistencia",
           "paragraphs": [
-            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros, y puedes añadir hasta 5 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Puedes pedir ayuda desde Asistencia. Antes de enviar verás los datos técnicos que acompañan al mensaje. Si pulsas Enviar sin añadir capturas, la aplicación envía tu mensaje a través de FormSubmit (https://formsubmit.co), que nos lo entrega por correo electrónico. Se incluyen tu dirección de respuesta si la escribes, la versión de la aplicación y de Android, el fabricante y modelo del dispositivo, el idioma y la región configurados y los errores técnicos registrados. El informe técnico no incluye tus rutinas ni tu historial.",
+            "Si adjuntas capturas, la aplicación intenta abrir tu aplicación de correo con el mensaje, los datos técnicos y las imágenes que hayas elegido. Puedes revisar el correo y decidir si lo envías. Si falla el envío directo, también intentaremos abrir tu aplicación de correo. Si envías un correo, recibiremos la dirección del remitente y lo que incluyas en él.",
             "Si nos escribes, usamos estos datos solo para responderte y arreglar la app. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
           ]
         },
@@ -2188,7 +2189,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 24 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.potcanopy.",
+            "Última actualización: 31 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.potcanopy.",
             "Aquí explicamos cómo se tratarán los datos al usar PotCanopy y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
@@ -2217,7 +2218,7 @@
         {
           "title": "4. Anuncios",
           "paragraphs": [
-            "La versión gratuita muestra anuncios de Google AdMob: banners y, a veces, anuncios a pantalla completa o voluntarios.",
+            "La versión gratuita muestra anuncios de Google AdMob: solo banners.",
             "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
             "Con Premium activo, la app no solicita anuncios. Esto no borra los datos que Google ya haya recibido."
           ],
@@ -2248,7 +2249,8 @@
         {
           "title": "7. Asistencia",
           "paragraphs": [
-            "Puedes escribirnos desde la opción de asistencia. Se abre tu aplicación de correo con un mensaje para nosotros, y puedes añadir hasta 5 capturas que tú eliges. Solo recibimos lo que decidas enviar, junto con tu dirección de correo.",
+            "Puedes pedir ayuda desde Asistencia. Antes de enviar verás los datos técnicos que acompañan al mensaje. Si pulsas Enviar sin añadir capturas, la aplicación envía tu mensaje a través de FormSubmit (https://formsubmit.co), que nos lo entrega por correo electrónico. Se incluyen tu dirección de respuesta si la escribes, la versión de la aplicación y de Android, el fabricante y modelo del dispositivo, el idioma y la región configurados y los errores técnicos registrados. El informe técnico no incluye tus plantas ni tus notas, y las fotos de tus plantas no se añaden automáticamente.",
+            "Si adjuntas capturas, la aplicación intenta abrir tu aplicación de correo con el mensaje, los datos técnicos y las imágenes que hayas elegido. Puedes revisar el correo y decidir si lo envías. Si falla el envío directo, también intentaremos abrir tu aplicación de correo. Si envías un correo, recibiremos la dirección del remitente y lo que incluyas en él.",
             "Si nos escribes, usamos estos datos solo para responderte y arreglar la app. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
           ]
         },
