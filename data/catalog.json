@@ -525,9 +525,10 @@
           ]
         },
         {
-          "title": "5. Compras",
+          "title": "5. Compras y actualizaciones",
           "paragraphs": [
-            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de fichas, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de fichas, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo.",
+            "Al abrirse, el juego también pregunta a Google Play si hay una versión nueva. Para ello, la biblioteca de Google recoge datos del dispositivo, la versión del juego y los módulos instalados. Van cifrados, no se comparten con terceros y Veltora Studio no los recibe. Si dices «Más tarde», el juego lo apunta en tu dispositivo."
           ]
         },
         {
@@ -672,9 +673,10 @@
           ]
         },
         {
-          "title": "5. Compras",
+          "title": "5. Compras y actualizaciones",
           "paragraphs": [
-            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de sellos, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de sellos, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo.",
+            "Para avisarte de que hay una versión nueva, el juego usa una biblioteca de Google Play. Google puede recoger datos del dispositivo, la versión del juego y los módulos instalados, solo para saber si hay una actualización. Veltora Studio no recibe esos datos. El juego guarda en tu dispositivo cuándo cerraste el último aviso, para no repetirlo enseguida."
           ]
         },
         {
@@ -816,7 +818,9 @@
         {
           "title": "5. Compras",
           "paragraphs": [
-            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de florines, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de florines, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo.",
+            "Aviso de versión nueva",
+            "Al abrirse, el juego pregunta a Google Play si hay una versión más reciente. Para responder, Google recoge datos del dispositivo, la versión del juego y los módulos que tiene instalados, y los envía cifrados. Solo se usan para saber si hay una actualización y cuánto ocupa. Veltora Studio no recibe estos datos. Si eliges «Más tarde», el juego lo apunta en tu dispositivo para no repetir el aviso durante un día."
           ]
         },
         {
@@ -958,7 +962,8 @@
         {
           "title": "5. Compras",
           "paragraphs": [
-            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de pétalos, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de pétalos, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo.",
+            "Aviso de versión nueva. Al abrirse, el juego pregunta a Google Play si hay una versión más reciente. Para responder, Google Play trata datos del dispositivo, la versión del juego y los módulos y paquetes de recursos instalados. Según Google, esos datos van cifrados, no se ceden a terceros y se borran tras un plazo fijo. Veltora Studio no los recibe. Ocurre también con Premium."
           ]
         },
         {
@@ -1100,7 +1105,9 @@
         {
           "title": "5. Compras",
           "paragraphs": [
-            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de guijarros, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de guijarros, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo.",
+            "Aviso de versión nueva",
+            "Al abrirse, el juego pregunta a Google Play si hay una versión más reciente. Para eso, el componente de actualizaciones de Google recoge datos técnicos del dispositivo, la versión del juego y la lista de sus módulos instalados. Según Google, los datos se cifran, no se ceden a terceros y se borran tras un plazo fijo. Veltora Studio no los recibe. Si eliges «Más tarde», el juego apunta en tu dispositivo la versión y la hora para no repetir el aviso durante 24 horas."
           ]
         },
         {
@@ -1710,7 +1717,7 @@
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "El juego guarda en tu dispositivo el progreso, las estrellas, las conchas, las mejoras de tu puerto, los colores de los cabos, los días que has hecho el puerto del día, la hora a la que recogiste las conchas de los barcos, los ajustes, si tienes Premium y los identificadores de tus compras de conchas, para no abonarlas dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
+            "El juego guarda en tu dispositivo el progreso, las estrellas, las conchas, las mejoras de tu puerto, los colores de los cabos, los días que has hecho el puerto del día, la hora a la que recogiste las conchas de los barcos, los ajustes, si tienes Premium y los identificadores de tus compras de conchas, para no abonarlas dos veces. Si aplazas un aviso de versión nueva, guarda qué versión era y cuándo lo aplazaste. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
             "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
             "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
           ]
@@ -1741,9 +1748,10 @@
           ]
         },
         {
-          "title": "5. Compras",
+          "title": "5. Compras y actualizaciones",
           "paragraphs": [
-            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de conchas, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de conchas, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo.",
+            "Al abrirse, el juego pregunta a Google Play si hay una versión nueva. Para eso, Google Play recibe, cifrados, datos técnicos del dispositivo, la versión del juego y la lista de sus módulos y paquetes de recursos instalados. Veltora Studio no recibe estos datos. Si hay una versión nueva, el juego te avisa y tú decides si la instalas."
           ]
         },
         {
