@@ -265,8 +265,9 @@
     "status": "En pruebas en Google Play",
     "platform": "Android",
     "genre": "Puzles",
-    "summary": "Ordena la ropa y deja cada balda perfecta.",
-    "description": "Mueve camisetas, botas, relojes y gafas hasta que cada balda quede ordenada por color, por tipo o por símbolo, con los movimientos justos.",
+    "tagline": "Cada cosa, en su balda.",
+    "summary": "Ordena cada balda y viste a tu personaje con lo que ganes.",
+    "description": "Mueve camisetas, botas, relojes y gafas hasta que cada balda quede ordenada por color, por tipo o por símbolo, con los movimientos justos. Ahora con 510 niveles, 15 ambientes y un personaje al que vestir.",
     "access_notice": "La prueba ya está abierta en Google Play. Sigue los tres pasos en orden y con la misma cuenta de Google en todos.",
     "test_steps": [
       {
@@ -290,26 +291,40 @@
     ],
     "cover": "ordena-el-armario-portada.png",
     "thumb": "ordena-el-armario-mini.png",
+    "features": [
+      {
+        "title": "Siempre algo distinto.",
+        "text": "Cajas de mudanza, lavadora, fundas y baldas con llave: cada ambiente nuevo trae lo suyo."
+      },
+      {
+        "title": "Tu propio vestidor.",
+        "text": "Crea tu personaje, consigue 24 prendas y fusiónalas."
+      },
+      {
+        "title": "Un encargo cada día.",
+        "text": "El mismo armario para todo el mundo, con premio si no faltas."
+      }
+    ],
     "screenshots": [
       {
         "file": "ordena-el-armario-1.png",
-        "alt": "Nivel 3 de Ordena el Armario, con collares, sombreros y bolsos en cuatro baldas",
-        "caption": "Cada cosa en su balda"
+        "alt": "Nivel 61 de Ordena el Armario, con cajas de mudanza, candados y tablones",
+        "caption": "Cada balda, de un solo color."
       },
       {
         "file": "ordena-el-armario-2.png",
-        "alt": "Nivel 24 de Ordena el Armario, con botas, camisetas, relojes, billetes y monedas",
-        "caption": "Por tipo o por color"
+        "alt": "Mi vestidor de Ordena el Armario: un personaje con pañuelo, gafas de sol, traje y corbata",
+        "caption": "Viste a tu personaje."
       },
       {
         "file": "ordena-el-armario-3.png",
-        "alt": "Nivel 17 de Ordena el Armario, con un símbolo en cada objeto",
-        "caption": "Por símbolos"
+        "alt": "Prendas del dormitorio de Ordena el Armario: gorro de dormir, pijama, reloj despertador y zapatillas",
+        "caption": "Consigue prendas y fusiónalas."
       },
       {
         "file": "ordena-el-armario-4.png",
-        "alt": "Nivel 40 de Ordena el Armario, con candados y tablones",
-        "caption": "Candados y tablones"
+        "alt": "Niveles del ambiente La cristalería, con sus estrellas",
+        "caption": "510 niveles en 15 ambientes."
       }
     ],
     "support_subject": "Soporte de Ordena el Armario",
