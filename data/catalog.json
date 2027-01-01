@@ -1940,7 +1940,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 30 de diciembre de 2026. Aplicación Android: com.veltora.devtestbridge.",
+            "Última actualización: 31 de diciembre de 2026. Aplicación Android: com.veltora.devtestbridge.",
             "La app la enseña también en inglés, portugués, francés y alemán."
           ]
         },
@@ -1956,7 +1956,7 @@
             "Tu cuenta: nombre de usuario, contraseña y código de recuperación, fecha de alta y última vez que entraste. Sirven para que puedas entrar. La contraseña y el código se guardan transformados y nadie puede leerlos.",
             "Lo que publicas: tus apps, su descripción y sus enlaces de grupo y de prueba. Sirven para que otras personas las prueben. También tu página web, solo si la pones en tu ficha; puedes quitarla cuando quieras.",
             "Tus intercambios: con quién los haces, qué días abres cada app y las notas que mandas. Sirven para que los dos sepáis cómo va la prueba.",
-            "Si las apps que pruebas están en tu móvil, y la versión de esas y de las tuyas, si te las instaló Google Play. La app pregunta a tu móvil solo por esas, no por las demás. Sirve para que su dueño sepa quién la tiene y quién tiene ya la última versión.",
+            "Si las apps que pruebas están en tu móvil, y la versión de esas y de las tuyas, si te las instaló Google Play. De las demás apps de tu móvil no se manda nada al servidor. Sirve para que su dueño sepa quién la tiene y quién tiene ya la última versión.",
             "Cuántas apps has terminado. Al marcar una como terminada o quitarla, se borra del servidor. De las terminadas queda el número y una huella que solo sirve para no contar dos veces la misma. A quien la probaba le queda un aviso con el nombre de la app y el tuyo, hasta que lo cierra o 30 días como máximo.",
             "Tus Chispas, tu avatar, tus pausas, tus amigos y las invitaciones de amistad, a quién bloqueas y los vídeos que ves para destacar una app. Sirven para que funcionen esas partes de la app.",
             "Lo que haces en Comunidad: los mensajes que escribes en la Sala, los squads en los que participas, las apps terminadas que decides enseñar en Publicadas y cuántas apps de otras personas abres cada día, para el ranking. Sirven para que la gente se ayude y se encuentre.",
@@ -1966,6 +1966,7 @@
             "Un identificador de tu móvil para avisarte, solo si activas los avisos de mensajes y propuestas. Nos lo da el servicio de mensajes de Google (Firebase). Se borra de nuestro servidor al apagar los avisos, al cerrar sesión o al borrar la cuenta.",
             "Tu dirección IP. El servidor la usa en memoria para frenar abusos y no la guarda en ningún archivo.",
             "Lo que nos escribes a Asistencia: tu correo, tu mensaje y lo que decidas adjuntar. Sirve para responderte.",
+            "Si activas la detección de pruebas de fuera, la app lee en tu móvil qué apps con icono hay instaladas y cuándo se instalaron, para encontrar las que instales desde Google Play a partir de ese momento y preguntarte si son pruebas. Lo mira al abrir la app y a la hora del recordatorio diario, si lo usas. Eso no sale del móvil ni se comparte con nadie. La lista no se guarda: solo el nombre y la fecha de las apps que te falte contestar y de las que digas que son pruebas. Puedes apagarla en Ajustes.",
             "No pedimos tu nombre real ni tu teléfono. En tu móvil quedan una copia de lo anterior, tus ajustes y, si algo falla, un breve registro técnico que solo se envía si tú lo añades a un mensaje. Lo que apuntas a mano (pruebas y testers) no sale del móvil y se queda en él si cierras sesión, por si vuelves; se borra al borrar la cuenta en la app."
           ]
         },
