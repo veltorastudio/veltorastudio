@@ -8,6 +8,8 @@ https://veltorastudio.github.io/veltorastudio/juegos/evopuzzle/cancelacion/
 https://veltorastudio.github.io/veltorastudio/juegos/evopuzzle/privacidad/
 https://veltorastudio.github.io/veltorastudio/juegos/ordena-el-armario/
 https://veltorastudio.github.io/veltorastudio/juegos/ordena-el-armario/privacidad/
+https://veltorastudio.github.io/veltorastudio/juegos/ordena-el-armario/eliminar-datos/
+https://veltorastudio.github.io/veltorastudio/juegos/ordena-el-armario/cancelacion/
 https://veltorastudio.github.io/veltorastudio/juegos/tramelody/
 https://veltorastudio.github.io/veltorastudio/juegos/tramelody/privacidad/
 https://veltorastudio.github.io/veltorastudio/juegos/barometown/
