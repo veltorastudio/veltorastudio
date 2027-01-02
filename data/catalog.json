@@ -2214,7 +2214,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 31 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.potcanopy.",
+            "Última actualización: 2 de enero de 2027. Aplicación Android en desarrollo: com.veltora.potcanopy.",
             "Aquí explicamos cómo se tratarán los datos al usar PotCanopy y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
@@ -2228,7 +2228,7 @@
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "La app guarda en tu dispositivo tus macetas y sus nombres, las notas y fotos del diario, los avisos, lo que has dicho de tu clima y de tu balcón (hemisferio, heladas, orientación y horas de sol), los ajustes y si has comprado Premium. Veltora Studio no recibe estos datos.",
+            "La app guarda en tu dispositivo tus macetas y sus nombres, las notas y fotos del diario, los avisos, lo que has dicho de tu clima y de tu balcón (hemisferio, heladas, orientación y horas de sol), los ajustes y si tienes Premium. Veltora Studio no recibe estos datos.",
             "No hace falta crear una cuenta. La app no solicita acceso a contactos, cámara, micrófono ni ubicación GPS. Tampoco pide permiso para ver tu galería: cuando quieres añadir una foto se abre el selector de Android y la app solo recibe la que tú eliges. Guarda una copia más pequeña, sin los datos ocultos de la foto (lugar, fecha y cámara), y no toca la original.",
             "Puedes borrar notas, fotos y macetas dentro de la app, o borrarlo todo desde los ajustes de Android o desinstalándola. No guardamos una copia, así que no podremos recuperarlos."
           ]
@@ -2250,7 +2250,7 @@
           "paragraphs": [
             "La versión gratuita muestra banners de Google AdMob arriba y abajo.",
             "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
-            "Con Premium activo, la app no solicita anuncios. En un móvil nuevo, si Google Play tarda en confirmar tu compra, puede verse algún anuncio hasta que responda. Esto no borra los datos que Google ya haya recibido."
+            "Con Premium activo, la app no solicita anuncios. En un móvil nuevo, si Google Play tarda en confirmar tu suscripción, puede verse algún anuncio hasta que responda. Esto no borra los datos que Google ya haya recibido."
           ],
           "links": [
             {
@@ -2273,7 +2273,7 @@
         {
           "title": "7. Compras",
           "paragraphs": [
-            "Premium es opcional, se paga una sola vez y quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si lo has comprado y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual que se renueva sola hasta que la canceles. Puedes cancelarla cuando quieras en Google Play > Pagos y suscripciones > Suscripciones. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si tienes la suscripción activa y guarda el resultado en tu dispositivo."
           ]
         },
         {
