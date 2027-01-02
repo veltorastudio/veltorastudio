@@ -2079,7 +2079,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 31 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.tickbraid.",
+            "Última actualización: 2 de enero de 2027. Aplicación Android en desarrollo: com.veltora.tickbraid.",
             "Aquí explicamos cómo se tratarán los datos al usar Tickbraid y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
@@ -2093,7 +2093,7 @@
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "La app guarda en tu dispositivo las rutinas que escribes (nombres, pasos, tiempos, colores y dibujos), la rutina que tengas en marcha, el historial de las últimas 100, los ajustes y si has comprado Premium. Veltora Studio no recibe estos datos.",
+            "La app guarda en tu dispositivo las rutinas que escribes (nombres, pasos, tiempos, colores y dibujos), la rutina que tengas en marcha, el historial de las últimas 100, los ajustes y si tienes Premium. Veltora Studio no recibe estos datos.",
             "No hace falta crear una cuenta. La app no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
             "Si guardas una rutina en un archivo, tú eliges dónde se guarda y a quién se la das. El archivo lleva el nombre de la rutina y sus pasos.",
             "Si activas «Decir el paso en voz alta», el nombre del paso se lee con la voz que tenga instalada tu móvil, y solo con voces que funcionan sin conexión. Esa voz es de Android o del fabricante y tiene sus propias condiciones; Veltora Studio no recibe lo que se lee.",
@@ -2134,7 +2134,7 @@
         {
           "title": "6. Compras",
           "paragraphs": [
-            "Premium es opcional, se paga una sola vez y quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si lo has comprado y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual que se renueva sola hasta que la canceles. Puedes cancelarla cuando quieras en Google Play > Pagos y suscripciones > Suscripciones. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si tienes la suscripción activa y guarda el resultado en tu dispositivo."
           ]
         },
         {
@@ -2522,7 +2522,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 31 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.stockroomcount.",
+            "Última actualización: 2 de enero de 2027. Aplicación Android en desarrollo: com.veltora.stockroomcount.",
             "Aquí explicamos cómo se tratarán los datos al usar Stockroom Count y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
@@ -2536,7 +2536,7 @@
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "La app guarda en tu dispositivo lo que apuntas (sitios, productos, cantidades, fechas, códigos de barras, notas y lista de la compra), los ajustes y si has comprado Premium. Antes de un cambio grande, como traer una copia o borrar un sitio, guarda también cómo estaba todo, para que puedas volver. Veltora Studio no recibe estos datos.",
+            "La app guarda en tu dispositivo lo que apuntas (sitios, productos, cantidades, fechas, códigos de barras, notas y lista de la compra), los ajustes y si tienes Premium. Antes de un cambio grande, como traer una copia o borrar un sitio, guarda también cómo estaba todo, para que puedas volver. Veltora Studio no recibe estos datos.",
             "No hace falta crear una cuenta. La app no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
             "Si guardas una copia o una tabla, tú eliges dónde se guarda y a quién se la das. El archivo lleva todo lo que has apuntado.",
             "Puedes borrar productos, sitios y listas dentro de la app, o borrarlo todo desde los ajustes de Android o desinstalándola. No guardamos una copia, así que no podremos recuperarlos."
@@ -2560,7 +2560,7 @@
           "paragraphs": [
             "La versión gratuita muestra banners de Google AdMob arriba y abajo. No aparecen mientras escribes.",
             "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
-            "Con Premium activo, la app no solicita anuncios. Si la instalas en otro móvil, espera unos segundos a que Google Play confirme tu compra; si la respuesta tarda más, puede salir algún anuncio hasta que llegue. Esto no borra los datos que Google ya haya recibido."
+            "Con Premium activo, la app no solicita anuncios. Si la instalas en otro móvil, espera unos segundos a que Google Play confirme tu suscripción; si la respuesta tarda más, puede salir algún anuncio hasta que llegue. Esto no borra los datos que Google ya haya recibido."
           ],
           "links": [
             {
@@ -2583,7 +2583,7 @@
         {
           "title": "6. Compras",
           "paragraphs": [
-            "Premium es opcional, se paga una sola vez y quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si lo has comprado y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual que se renueva sola hasta que la canceles. Puedes cancelarla cuando quieras en Google Play > Pagos y suscripciones > Suscripciones. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si tienes la suscripción activa y guarda el resultado en tu dispositivo."
           ]
         },
         {
@@ -2668,7 +2668,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 31 de diciembre de 2026. Aplicación Android en desarrollo: com.veltora.knocktally.",
+            "Última actualización: 2 de enero de 2027. Aplicación Android en desarrollo: com.veltora.knocktally.",
             "Aquí explicamos cómo se tratarán los datos al usar Knock Tally y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
           ]
         },
@@ -2682,7 +2682,7 @@
         {
           "title": "2. Datos que se guardan en tu dispositivo",
           "paragraphs": [
-            "La app guarda en tu dispositivo tus contadores (nombre, color, objetivo y demás ajustes), cada cuenta con su fecha y su hora, cómo se nota tu mesa (tres números) y si has comprado Premium. Antes de traer una copia guarda también cómo estaba todo, para que puedas volver. Veltora Studio no recibe estos datos.",
+            "La app guarda en tu dispositivo tus contadores (nombre, color, objetivo y demás ajustes), cada cuenta con su fecha y su hora, cómo se nota tu mesa (tres números) y si tienes Premium. Antes de traer una copia guarda también cómo estaba todo, para que puedas volver. Veltora Studio no recibe estos datos.",
             "No hace falta crear una cuenta. La app no solicita acceso a micrófono, cámara, contactos, fotos ni ubicación GPS.",
             "Si guardas una copia o una tabla, tú eliges dónde se guarda y a quién se la das. El archivo lleva todo lo que has contado.",
             "Puedes borrar contadores dentro de la app, o borrarlo todo desde los ajustes de Android o desinstalándola. No guardamos una copia, así que no podremos recuperarlos."
@@ -2724,7 +2724,7 @@
         {
           "title": "6. Compras",
           "paragraphs": [
-            "Premium es opcional, se paga una sola vez y quita los anuncios. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si lo has comprado y guarda el resultado en tu dispositivo."
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual que se renueva sola hasta que la canceles. Puedes cancelarla cuando quieras en Google Play > Pagos y suscripciones > Suscripciones. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si tienes la suscripción activa y guarda el resultado en tu dispositivo."
           ]
         },
         {
