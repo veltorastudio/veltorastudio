@@ -2323,13 +2323,33 @@
     "slug": "fuel-notebook",
     "name": "Fuel Notebook",
     "category": "aplicaciones",
-    "status": "Próximamente · En desarrollo",
+    "status": "En pruebas en Google Play",
     "platform": "Android",
     "genre": "Coche y gastos",
     "tagline": "Lo que te cuesta el coche de verdad.",
     "summary": "Un cuaderno para los gastos de tu coche.",
     "description": "Apunta repostajes, revisiones y seguros con los datos del tique, y mira tu consumo real y lo que te cuesta cada kilómetro.",
-    "access_notice": "Estamos desarrollando Fuel Notebook. Todavía no está disponible para descargar.",
+    "access_notice": "La prueba ya está abierta en Google Play. Sigue los tres pasos en orden y con la misma cuenta de Google en todos.",
+    "test_steps": [
+      {
+        "title": "Únete al grupo",
+        "text": "Abre el grupo de Google con la cuenta que usas en Google Play y pulsa «Unirme al grupo».",
+        "label": "UNIRME AL GRUPO",
+        "url": "https://groups.google.com/g/fuel-notebook-testers"
+      },
+      {
+        "title": "Acepta ser tester",
+        "text": "Con esa misma cuenta, acepta la invitación para probar la aplicación. Si acabas de entrar en el grupo, puede tardar unos minutos en funcionar.",
+        "label": "ACEPTAR SER TESTER",
+        "url": "https://play.google.com/apps/testing/com.veltora.fuelnotebook"
+      },
+      {
+        "title": "Descarga la aplicación",
+        "text": "Instálala desde Google Play. Para ayudarnos, sigue como tester al menos 14 días seguidos y cuéntanos qué te parece.",
+        "label": "DESCARGAR LA APLICACIÓN",
+        "url": "https://play.google.com/store/apps/details?id=com.veltora.fuelnotebook"
+      }
+    ],
     "cover": "fuel-notebook.jpg",
     "thumb": "fuel-notebook-mini.jpg",
     "features": [
@@ -2346,7 +2366,23 @@
         "text": "Revisión, seguro, ITV o ruedas: por fecha, por kilómetros o por lo que llegue antes."
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "file": "fuel-notebook-1.jpg",
+        "alt": "Cuaderno de Fuel Notebook con el consumo medio, el coste por kilómetro y los gastos en una carretera.",
+        "caption": "Consumo y coste real, de un vistazo."
+      },
+      {
+        "file": "fuel-notebook-2.jpg",
+        "alt": "Apunte de un repostaje en Fuel Notebook con importe, litros y precio.",
+        "caption": "Pon dos datos del tique; el tercero sale solo."
+      },
+      {
+        "file": "fuel-notebook-3.jpg",
+        "alt": "Cuentas de Fuel Notebook con lo gastado, lo recorrido y la gráfica de consumo.",
+        "caption": "Cuánto gasta tu coche, depósito a depósito."
+      }
+    ],
     "support_subject": "Consulta sobre Fuel Notebook",
     "documents": {
       "privacy": [
