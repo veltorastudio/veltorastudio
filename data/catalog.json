@@ -21,7 +21,6 @@
         "caption": "Menú y avatar"
       }
     ],
-    "deletion_url": "https://evopuzzle-privacidad-veltorastudio.franky91-91.chatgpt.site/eliminar-datos/",
     "documents": {
       "cancellation": [
         {
@@ -91,7 +90,7 @@
           "links": [
             {
               "label": "esta página de eliminación de cuentas y datos",
-              "url": "https://evopuzzle-privacidad-veltorastudio.franky91-91.chatgpt.site/eliminar-datos/"
+              "url": "https://veltorastudio.pages.dev/juegos/evopuzzle/eliminar-datos/"
             }
           ]
         },
@@ -224,7 +223,7 @@
           "links": [
             {
               "label": "Abrir la página de eliminación de cuentas y datos de EvoPuzzle",
-              "url": "https://evopuzzle-privacidad-veltorastudio.franky91-91.chatgpt.site/eliminar-datos/"
+              "url": "https://veltorastudio.pages.dev/juegos/evopuzzle/eliminar-datos/"
             },
             {
               "label": "Agencia Española de Protección de Datos",
@@ -250,6 +249,71 @@
             {
               "label": "Privacidad del alojamiento GitHub Pages",
               "url": "https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement"
+            }
+          ]
+        }
+      ],
+      "deletion": [
+        {
+          "title": "Sin reinstalar ni iniciar sesión en esta web",
+          "paragraphs": [
+            "Puedes pedir la eliminación de una cuenta de EvoPuzzle, su progreso en la nube o los datos de asistencia que nos hayas enviado."
+          ]
+        },
+        {
+          "title": "Enviar una solicitud",
+          "paragraphs": [
+            "Escribe a soporte.veltorastudio@gmail.com con el asunto «Eliminar cuenta y datos - EvoPuzzle».",
+            "Indica qué deseas eliminar: cuenta y progreso de EvoPuzzle, informes de asistencia u otros datos.",
+            "Para una cuenta, escribe preferiblemente desde el correo que vinculaste al juego. Para asistencia, facilita la referencia del informe o la fecha aproximada si la conoces.",
+            "No adjuntes contraseñas, códigos de acceso, datos bancarios ni documentos de identidad salvo que acordemos una verificación necesaria y proporcionada.",
+            "Si no tienes una app de correo configurada, copia la dirección y envía el mensaje desde tu correo web. Pulsar el enlace no envía nada automáticamente.",
+            "El responsable es Francisco Javier Ruiz Vidal, Veltora Studio, España. Pediremos únicamente lo necesario para localizar los datos y comprobar que puedes solicitar su eliminación. Atenderemos tu petición sin dilación indebida, dentro de los plazos legales aplicables, y comunicaremos el resultado o cualquier información adicional necesaria."
+          ],
+          "links": [
+            {
+              "label": "Preparar correo de eliminación",
+              "url": "mailto:soporte.veltorastudio@gmail.com?subject=Eliminar%20cuenta%20y%20datos%20-%20EvoPuzzle&body=Hola%2C%20quiero%20solicitar%20la%20eliminaci%C3%B3n%20de%20mis%20datos%20de%20EvoPuzzle.%0A%0ATipo%20de%20solicitud%20%28cuenta%2Fasistencia%2Fotros%29%3A%0AReferencia%20del%20informe%20o%20fecha%20aproximada%20%28si%20la%20conozco%29%3A%0A"
+            }
+          ]
+        },
+        {
+          "title": "Qué se elimina y qué puede conservarse",
+          "paragraphs": [
+            "Una eliminación válida de cuenta comprende la cuenta de EvoPuzzle, las identidades vinculadas, sesiones, asociaciones con instalaciones y copia de progreso en el servicio de cuentas. Si solicitas eliminar informes, retiraremos los que podamos localizar y los datos asociados bajo nuestro control, trasladando la petición a proveedores que los traten por nuestra cuenta cuando corresponda.",
+            "Solo se conservará la información mínima necesaria cuando exista un motivo legítimo, como una obligación legal, prevención de fraude o defensa de reclamaciones. Si se aplica una excepción, explicaremos su motivo y su alcance; el uso quedará limitado a esa finalidad. Los registros propios de Google Play y otros servicios están sujetos a sus políticas y controles.",
+            "Eliminar EvoPuzzle no elimina tu cuenta de Google, tu correo ni cancela una suscripción. Gestiona las renovaciones en Google Play. No necesitas cancelar una suscripción como requisito para pedir la eliminación de tus datos."
+          ],
+          "links": [
+            {
+              "label": "Gestionar suscripciones en Google Play",
+              "url": "https://play.google.com/store/account/subscriptions"
+            }
+          ]
+        },
+        {
+          "title": "También desde la aplicación",
+          "paragraphs": [
+            "Si la nube está disponible y has iniciado sesión: Ajustes > Cuenta y progreso > Eliminar cuenta. Puede ser necesario verificar de nuevo tu identidad y confirmar la eliminación. Este proceso intenta retirar también la partida local y la copia recuperable del juego.",
+            "Si no usas una cuenta, la partida es local. Para borrar todos los datos del juego en el dispositivo: Android > Ajustes > Aplicaciones > EvoPuzzle > Almacenamiento > Borrar datos. Revisa las copias de seguridad del sistema que puedas mantener. En la versión 0.9.43 y posteriores, Ajustes > Privacidad > Borrar diagnósticos locales permite borrar solo registros técnicos e informes pendientes sin perder la partida.",
+            "Cerrar sesión, empezar una partida nueva o desinstalar no elimina por sí solo los datos enviados a la nube o a asistencia. Puedes pedir la eliminación de informes de asistencia sin borrar tu cuenta."
+          ]
+        },
+        {
+          "title": "Privacidad y otros derechos",
+          "paragraphs": [
+            "El mismo contacto atiende acceso, rectificación, supresión, oposición, limitación y portabilidad cuando correspondan. Puedes reclamar ante la Agencia Española de Protección de Datos o la autoridad competente.",
+            "Consulta la política de privacidad completa de EvoPuzzle para conocer datos, proveedores, conservación y controles de anuncios.",
+            "Actualizado el 2 de enero de 2027. Esta página no requiere registro ni recoge datos por sí misma en un formulario."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            },
+            {
+              "label": "Política de privacidad de EvoPuzzle",
+              "url": "https://veltorastudio.pages.dev/juegos/evopuzzle/privacidad/"
             }
           ]
         }
