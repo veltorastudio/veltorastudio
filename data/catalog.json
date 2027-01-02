@@ -21,7 +21,6 @@
         "caption": "Menú y avatar"
       }
     ],
-    "deletion_url": "https://evopuzzle-privacidad-veltorastudio.franky91-91.chatgpt.site/eliminar-datos/",
     "documents": {
       "cancellation": [
         {
@@ -91,7 +90,7 @@
           "links": [
             {
               "label": "esta página de eliminación de cuentas y datos",
-              "url": "https://evopuzzle-privacidad-veltorastudio.franky91-91.chatgpt.site/eliminar-datos/"
+              "url": "https://veltorastudio.pages.dev/juegos/evopuzzle/eliminar-datos/"
             }
           ]
         },
@@ -224,7 +223,7 @@
           "links": [
             {
               "label": "Abrir la página de eliminación de cuentas y datos de EvoPuzzle",
-              "url": "https://evopuzzle-privacidad-veltorastudio.franky91-91.chatgpt.site/eliminar-datos/"
+              "url": "https://veltorastudio.pages.dev/juegos/evopuzzle/eliminar-datos/"
             },
             {
               "label": "Agencia Española de Protección de Datos",
@@ -250,6 +249,67 @@
             {
               "label": "Privacidad del alojamiento GitHub Pages",
               "url": "https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement"
+            }
+          ]
+        }
+      ],
+      "deletion": [
+        {
+          "title": "Qué puedes eliminar",
+          "paragraphs": [
+            "EvoPuzzle es un juego de Veltora Studio para Android (com.franky.evopuzzle). Aquí puedes consultar cómo eliminar tu cuenta, tu progreso en la nube, tus informes de asistencia y los datos guardados en tu dispositivo. No necesitas instalar el juego ni iniciar sesión en esta web."
+          ]
+        },
+        {
+          "title": "Eliminar la cuenta desde el juego",
+          "paragraphs": [
+            "Si utilizas una cuenta, abre Ajustes > Cuenta y progreso > Eliminar cuenta. El servicio puede pedir autenticación reciente y confirmación. La eliminación comprende la cuenta de EvoPuzzle, sus identidades vinculadas, sesiones y copia de progreso del servicio; el juego también intenta retirar la partida local asociada y su copia recuperable. Si algún archivo local no puede borrarse, se informa para que completes el borrado desde Android."
+          ]
+        },
+        {
+          "title": "Solicitarlo por correo, sin el juego",
+          "paragraphs": [
+            "Escribe a soporte.veltorastudio@gmail.com con el asunto «Eliminar cuenta y datos - EvoPuzzle». Indica si deseas eliminar tu cuenta, informes de asistencia u otros datos; para una cuenta, utiliza de preferencia el correo vinculado y, para un informe, su referencia o fecha aproximada. No envíes contraseñas, códigos de acceso ni el número completo de una tarjeta.",
+            "Solo solicitaremos lo necesario para localizar la información y verificar tu legitimación. Atenderemos la petición sin dilación indebida y dentro de los plazos legales aplicables; te comunicaremos el resultado y cualquier motivo justificado de conservación o necesidad de información adicional. Si un proveedor procesa datos por nuestra cuenta, trasladaremos la solicitud cuando corresponda."
+          ]
+        },
+        {
+          "title": "Borrar los datos del dispositivo",
+          "paragraphs": [
+            "Desde la versión 0.9.43, Ajustes > Privacidad > Borrar diagnósticos locales elimina registros técnicos e informes pendientes, sin reiniciar la partida. Para borrar todo, utiliza Android > Ajustes > Aplicaciones > EvoPuzzle > Almacenamiento > Borrar datos. Las denominaciones varían según el dispositivo. Revisa también las copias de seguridad del sistema que pudieras mantener.",
+            "«Nueva partida» y cerrar sesión no equivalen a eliminar todos los datos. Borrar el almacenamiento o desinstalar no borra una copia en la nube, correos ya enviados ni registros propios de Google Play. Eliminar una cuenta no cancela una suscripción. Puedes solicitar la eliminación de informes por separado sin perder el progreso."
+          ]
+        },
+        {
+          "title": "Suscripciones y compras",
+          "paragraphs": [
+            "Eliminar la cuenta, borrar datos o desinstalar EvoPuzzle no cancela una suscripción ni solicita un reembolso. Si tienes una suscripción activa, cancélala en Google Play."
+          ],
+          "links": [
+            {
+              "label": "Gestionar o cancelar suscripciones en Google Play",
+              "url": "https://play.google.com/store/account/subscriptions"
+            }
+          ]
+        },
+        {
+          "title": "Qué se conserva y durante cuánto tiempo",
+          "paragraphs": [
+            "Cuenta y progreso sincronizado: mientras mantengas la cuenta o sean necesarios para el servicio solicitado; se eliminan al tramitar una solicitud válida, salvo la información mínima que legalmente deba conservarse.",
+            "Asistencia y correos: durante la atención y el seguimiento necesario; después se eliminan o anonimizan, salvo conservación justificada por obligaciones legales o reclamaciones.",
+            "Compras: mientras resulte necesario para entregar y restaurar derechos, prevenir fraude o cumplir obligaciones legales. Los registros propios de Google están sujetos a sus condiciones.",
+            "Si una eliminación requiere conservar datos concretos por obligación legal, seguridad o una reclamación, explicaremos el motivo y limitaremos el acceso y el uso a esa finalidad. No conservaremos toda una cuenta indefinidamente para una finalidad limitada. Los proveedores aplican además los plazos y controles de sus propios servicios."
+          ]
+        },
+        {
+          "title": "Más información",
+          "paragraphs": [
+            "Eliminar la cuenta de EvoPuzzle no elimina tu cuenta de Google ni tu buzón de correo. La política de privacidad explica todos los tratamientos y tus demás derechos."
+          ],
+          "links": [
+            {
+              "label": "Política de privacidad de EvoPuzzle",
+              "url": "https://veltorastudio.pages.dev/juegos/evopuzzle/privacidad/"
             }
           ]
         }

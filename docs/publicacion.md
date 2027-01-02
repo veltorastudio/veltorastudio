@@ -62,4 +62,4 @@ EvoPuzzle está disponible en Google Play. El campo `store_url` del catálogo en
 
 La dirección de comprobación es https://veltorastudio.pages.dev/app-ads.txt. El constructor de Cloudflare la incluye en la raíz de la publicación. La carpeta de referencia `infrastructure/domain-root/` no se publica en Cloudflare.
 
-La política de EvoPuzzle se publica en `juegos/evopuzzle/privacidad/`, dentro del mismo dominio que su ficha. Su texto se mantiene en `documents.privacy` de `data/catalog.json` y se genera con el resto del portal y del sitemap. La página de eliminación conserva su dirección específica del Site. Cada nuevo producto necesita sus propios textos legales.
+La política de EvoPuzzle se publica en `juegos/evopuzzle/privacidad/`, dentro del mismo dominio que su ficha. Su texto se mantiene en `documents.privacy` de `data/catalog.json` y se genera con el resto del portal y del sitemap. La página de eliminación se publica en `juegos/evopuzzle/eliminar-datos/` y su texto se mantiene en `documents.deletion`. Cada nuevo producto necesita sus propios textos legales.
