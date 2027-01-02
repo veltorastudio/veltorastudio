@@ -422,6 +422,139 @@
             "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
           ]
         }
+      ],
+      "deletion": [
+        {
+          "title": "Información de esta página",
+          "paragraphs": [
+            "Última actualización: 2 de enero de 2027. Aplicación Android: com.veltora.ordenaelarmario.",
+            "Aquí explicamos cómo borrar tus datos de Ordena el Armario (en inglés, Sort the Wardrobe), un juego de Veltora Studio. El juego no tiene cuentas, así que no hay ninguna cuenta que eliminar."
+          ]
+        },
+        {
+          "title": "1. Borrar la partida de tu móvil",
+          "paragraphs": [
+            "Tu progreso, tus monedas, tus botones, tu personaje, sus prendas y los ajustes se guardan solo en tu dispositivo. Veltora Studio no los recibe, así que los borras tú:",
+            "En los ajustes de Android, abre Aplicaciones > Ordena el Armario > Almacenamiento y pulsa «Borrar datos» o «Borrar almacenamiento». Los nombres pueden cambiar según el móvil. También puedes desinstalar el juego.",
+            "El borrado es inmediato y no se puede deshacer. Perderás también los botones que hayas comprado y no hayas gastado, y las prendas conseguidas con ellos: no guardamos una copia y no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "2. Borrar lo que nos enviaste por Asistencia",
+          "paragraphs": [
+            "Si nos escribiste desde Ajustes > Asistencia o por correo, podemos tener tu mensaje, tu correo si lo pusiste, los datos técnicos que acompañan al mensaje (versión del juego y de Android, modelo e idioma del móvil y errores detectados) y las capturas que adjuntaras.",
+            "Para que lo borremos, escribe a soporte.veltorastudio@gmail.com con el asunto «Eliminar mis datos de Ordena el Armario». Hazlo desde el mismo correo que nos diste o, si no pusiste ninguno, dinos la fecha aproximada y de qué trataba el mensaje para poder encontrarlo. No hace falta que expliques el motivo.",
+            "Borraremos esos mensajes y te lo confirmaremos en el plazo máximo de un mes. Solo conservaremos lo que la ley nos obligue a guardar, y te diremos qué es y por qué."
+          ]
+        },
+        {
+          "title": "3. Datos de los anuncios",
+          "paragraphs": [
+            "Los datos que recoge el SDK de anuncios de Google los trata Google, y Veltora Studio no puede borrarlos uno a uno. Puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android y gestionar tu actividad publicitaria en tu cuenta de Google.",
+            "Si la opción está disponible en tu región, también puedes cambiar tu consentimiento en Ajustes > Privacidad y anuncios, dentro del juego."
+          ],
+          "links": [
+            {
+              "label": "Abrir Mi centro de anuncios de Google",
+              "url": "https://myadcenter.google.com/"
+            },
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            }
+          ]
+        },
+        {
+          "title": "4. Compras y suscripción",
+          "paragraphs": [
+            "Borrar los datos o desinstalar el juego no cancela Premium. Si tienes la suscripción activa, cancélala antes en Google Play para que no se renueve.",
+            "Google conserva el historial de tus pagos según sus propias condiciones. Veltora Studio no recibe los datos de tu tarjeta."
+          ],
+          "links": [
+            {
+              "label": "Abrir mis suscripciones de Google Play",
+              "url": "https://play.google.com/store/account/subscriptions"
+            }
+          ]
+        }
+      ],
+      "cancellation": [
+        {
+          "title": "Información de esta página",
+          "paragraphs": [
+            "Última actualización: 2 de enero de 2027. Aplicación Android: com.veltora.ordenaelarmario, desde la versión 1.3.",
+            "Estas son las condiciones de Premium, la suscripción opcional de Ordena el Armario, y de los paquetes de botones. Los ofrece Veltora Studio (Francisco Javier Ruiz Vidal, España) y el pago lo gestiona Google Play."
+          ]
+        },
+        {
+          "title": "1. Qué incluye Premium",
+          "paragraphs": [
+            "Mientras la suscripción está activa, el juego no muestra anuncios y te da 60 botones por cada día que lo abras. Los botones de los días que no lo abras no se acumulan.",
+            "No necesitas Premium para jugar: todos los niveles se pueden superar sin pagar. Con Premium no aparecen los vídeos voluntarios que dan monedas o botones."
+          ]
+        },
+        {
+          "title": "2. Planes, precio y renovación",
+          "paragraphs": [
+            "Hay dos planes con las mismas ventajas: uno semanal, que se cobra cada semana, y uno mensual, que se cobra cada mes. El precio de cada plan, en tu moneda, aparece en la Tienda del juego y en la pantalla de Google Play antes de que confirmes la compra.",
+            "La suscripción se renueva automáticamente por el mismo periodo hasta que la canceles. El cobro se hace con el método de pago de tu cuenta de Google. Si un cobro falla y no se soluciona, Premium deja de estar activo.",
+            "Si cambia el precio, se te avisará conforme a las normas de Google Play antes de aplicarlo a tu suscripción."
+          ]
+        },
+        {
+          "title": "3. Cancelar la renovación",
+          "paragraphs": [
+            "Dentro del juego, abre Tienda > «Gestionar o cancelar suscripción». También puedes hacerlo en Google Play > Pagos y suscripciones > Suscripciones, con la misma cuenta de Google con la que te suscribiste.",
+            "Después de cancelar, conservas Premium hasta el final del periodo que ya has pagado. Luego vuelven los anuncios y dejas de recibir los 60 botones diarios. Conservas los botones y las prendas que ya tengas.",
+            "Desinstalar el juego o borrar sus datos no cancela la suscripción."
+          ],
+          "links": [
+            {
+              "label": "Abrir mis suscripciones de Google Play",
+              "url": "https://play.google.com/store/account/subscriptions"
+            },
+            {
+              "label": "Ver la ayuda oficial de cancelación",
+              "url": "https://support.google.com/googleplay/answer/7018481?hl=es"
+            }
+          ]
+        },
+        {
+          "title": "4. Cambiar de móvil o reinstalar",
+          "paragraphs": [
+            "Premium va unido a tu cuenta de Google. Si instalas el juego en otro móvil con esa cuenta, se activa al consultar Google Play; si no aparece, pulsa «Restaurar compra» en la Tienda o en Ajustes.",
+            "La partida no se traslada: el progreso, las prendas y los botones, también los comprados, se guardan solo en el móvil donde juegas y se pierden si desinstalas el juego o borras sus datos."
+          ]
+        },
+        {
+          "title": "5. Paquetes de botones",
+          "paragraphs": [
+            "Son compras sueltas, sin renovación. Cada paquete indica cuántos botones contiene y su precio antes de pagar. Los botones solo sirven para conseguir prendas dentro del juego: no son dinero, no se pueden canjear por dinero ni pasar a otra persona."
+          ]
+        },
+        {
+          "title": "6. Reembolsos",
+          "paragraphs": [
+            "Los reembolsos de la suscripción y de los paquetes se piden en Google Play y siguen sus políticas, que dependen de la compra y del país. Cancelar la suscripción detiene la próxima renovación, pero no devuelve por sí solo el periodo en curso.",
+            "Si has tenido un problema con una compra, escríbenos a soporte.veltorastudio@gmail.com con el asunto «Soporte de Ordena el Armario» y te ayudaremos. No envíes datos de tu tarjeta. Nada de lo que se dice aquí limita los derechos que la ley te reconoce como consumidor."
+          ],
+          "links": [
+            {
+              "label": "Consultar o solicitar un reembolso en Google Play",
+              "url": "https://support.google.com/googleplay/answer/15574897?hl=es"
+            },
+            {
+              "label": "Política de reembolsos en el Espacio Económico Europeo y el Reino Unido",
+              "url": "https://support.google.com/googleplay/answer/15576634?hl=es"
+            }
+          ]
+        },
+        {
+          "title": "7. Cambios en estas condiciones",
+          "paragraphs": [
+            "Si cambian las condiciones, publicaremos la nueva versión en esta misma página con su fecha de actualización. Si el cambio afecta a una suscripción activa, avisaremos antes de que se aplique."
+          ]
+        }
       ]
     }
   },
