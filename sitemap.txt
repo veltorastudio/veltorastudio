@@ -43,3 +43,4 @@ https://veltorastudio.github.io/veltorastudio/aplicaciones/knock-tally/privacida
 https://veltorastudio.github.io/veltorastudio/juegos/stampleat/privacidad/
 https://veltorastudio.github.io/veltorastudio/aplicaciones/pocket-placard/privacidad/
 https://veltorastudio.github.io/veltorastudio/aplicaciones/roll-call-tally/privacidad/
+https://veltorastudio.github.io/veltorastudio/aplicaciones/hookheight/privacidad/
