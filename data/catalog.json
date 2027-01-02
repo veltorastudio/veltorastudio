@@ -2774,5 +2774,347 @@
         }
       ]
     }
+  },
+  {
+    "slug": "stampleat",
+    "name": "Stampleat",
+    "category": "juegos",
+    "only_policies": true,
+    "platform": "Android",
+    "support_subject": "Consulta sobre Stampleat",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 2 de enero de 2027. Aplicación Android en desarrollo: com.veltora.stampleat.",
+            "Aquí explicamos cómo se tratarán los datos al jugar a Stampleat y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Stampleat es un juego de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "El juego guarda en tu dispositivo el progreso, las estrellas, los lacres, los sellos pegados en el álbum, los tapetes, los días que has hecho la tira del día, los sellos que dibujas, los ajustes, si tienes Premium y los identificadores de tus compras de lacres, para no abonarlas dos veces. También guarda una copia de la partida, dentro del propio juego, por si se dañara. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. El juego no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Puedes borrar estos datos desde los ajustes de Android o desinstalando el juego. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra anuncios de Google AdMob: banners arriba y abajo, anuncios a pantalla completa entre niveles y anuncios voluntarios a cambio de una pista.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, el juego no solicita anuncios. Si estrenas el juego en otro móvil, primero espera la respuesta de Google Play; si tarda más de unos segundos, puede mostrar anuncios hasta que Google Play confirme tu Premium. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "4. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir jugando. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro del juego. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "5. Compras y actualizaciones",
+          "paragraphs": [
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual, que puedes cancelar cuando quieras en Google Play. También se venden paquetes de lacres, que solo sirven dentro del juego. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. El juego consulta a Google Play tus compras y guarda el resultado en tu dispositivo.",
+            "Al abrirse, el juego también pregunta a Google Play si hay una versión nueva. Para ello, la biblioteca de Google recoge datos del dispositivo, la versión del juego y los módulos instalados. Van cifrados, no se comparten con terceros y Veltora Studio no los recibe. Si dices «Más tarde», el juego lo apunta en tu dispositivo."
+          ]
+        },
+        {
+          "title": "6. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión del juego, la versión de Android, la marca, el modelo, el idioma y la región del móvil y los errores técnicos que haya detectado el juego (qué parte del código falló, sin datos tuyos). No se envían tus lacres, tus sellos, tu progreso ni tus compras. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar el juego. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "7. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "8. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "9. Menores",
+          "paragraphs": [
+            "Stampleat está dirigido a personas de 13 años o más."
+          ]
+        },
+        {
+          "title": "10. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "pocket-placard",
+    "name": "Pocket Placard",
+    "category": "aplicaciones",
+    "only_policies": true,
+    "platform": "Android",
+    "support_subject": "Consulta sobre Pocket Placard",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 2 de enero de 2027. Aplicación Android en desarrollo: com.veltora.pocketplacard.",
+            "Aquí explicamos cómo se tratarán los datos al usar Pocket Placard y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Pocket Placard es una app de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "La app guarda en tu dispositivo tus carteles, los nombres y notas de las personas que esperas, el nombre de tu negocio o empresa si lo pones, tu horario, los ajustes y si tienes Premium. Antes de un cambio grande, como traer una copia o vaciar la lista de nombres, guarda también cómo estaba todo, para que puedas volver. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. La app no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS.",
+            "Si guardas una copia, tú eliges dónde se guarda y a quién se la das. El archivo lleva todos tus carteles y los nombres de la lista.",
+            "Los nombres de la lista son de otras personas: apunta solo lo que necesites para recogerlas y bórralos después. Recuerda que, al enseñar un cartel, lo puede leer cualquiera que esté delante.",
+            "Puedes borrar carteles y nombres dentro de la app, o borrarlo todo desde los ajustes de Android o desinstalándola. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Permisos",
+          "paragraphs": [
+            "La app usa internet para los anuncios, la suscripción y la asistencia. No pide ningún otro permiso. Repartir un cartel entre varios móviles no los conecta entre sí: cada uno escribe el mismo texto y enseña su parte."
+          ]
+        },
+        {
+          "title": "4. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra banners de Google AdMob arriba y abajo en los menús. No aparecen mientras escribes ni con un cartel a la vista.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, la app no solicita anuncios. Si la instalas en otro móvil, espera unos segundos a que Google Play confirme tu suscripción; si la respuesta tarda más, puede salir algún anuncio hasta que llegue. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "5. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir usando la app. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro de la app. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "6. Compras",
+          "paragraphs": [
+            "Premium es opcional: quita los anuncios y añade los carteles de neón y de bombillas. Es una suscripción semanal o mensual que se renueva sola hasta que la canceles. Puedes cancelarla cuando quieras en Google Play > Pagos y suscripciones > Suscripciones. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si tienes la suscripción activa y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "7. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión de la app, la versión de Android, el fabricante y el modelo del móvil, su idioma y región, y los errores técnicos que haya detectado la app (qué parte del código falló, sin datos tuyos). No se envían tus carteles ni los nombres de la lista. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, o si el envío directo falla, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar la app. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas o datos de pago."
+          ]
+        },
+        {
+          "title": "8. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "9. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "10. Menores",
+          "paragraphs": [
+            "Pocket Placard está dirigida a personas adultas. No está pensada para menores."
+          ]
+        },
+        {
+          "title": "11. Lo que no es",
+          "paragraphs": [
+            "Ningún cartel de la app parpadea, pero no es un producto sanitario ni promete ser adecuada para cada persona. La distancia a la que se lee un cartel es orientativa. No sirve para avisar de emergencias ni sustituye a las señales oficiales."
+          ]
+        },
+        {
+          "title": "12. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "roll-call-tally",
+    "name": "Roll Call Tally",
+    "category": "aplicaciones",
+    "only_policies": true,
+    "platform": "Android",
+    "support_subject": "Consulta sobre Roll Call Tally",
+    "documents": {
+      "privacy": [
+        {
+          "title": "Información de esta política",
+          "paragraphs": [
+            "Última actualización: 2 de enero de 2027. Aplicación Android en desarrollo: com.veltora.rollcalltally.",
+            "Aquí explicamos cómo se tratarán los datos al usar Roll Call Tally y al escribir a la asistencia. Si algo cambia antes de publicarla, actualizaremos esta página."
+          ]
+        },
+        {
+          "title": "1. Responsable y contacto",
+          "paragraphs": [
+            "Roll Call Tally es una app de Veltora Studio. El responsable de los tratamientos propios descritos aquí es Francisco Javier Ruiz Vidal, en España.",
+            "Contacto de privacidad y asistencia: soporte.veltorastudio@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Datos que se guardan en tu dispositivo",
+          "paragraphs": [
+            "La app guarda en tu dispositivo lo que apuntas (grupos, nombres o apodos de las personas, asistencia, faltas, retrasos y notas), los ajustes y si tienes Premium. También guarda sola cómo estaba todo el día anterior y antes de un cambio grande, como traer una copia o borrar un grupo, para que puedas volver. Veltora Studio no recibe estos datos.",
+            "No hace falta crear una cuenta. La app no solicita acceso a contactos, cámara, micrófono, fotos ni ubicación GPS, y no copia estos datos a la nube de Google.",
+            "Solo salen del móvil si tú lo haces: al enviar un resumen, un PDF o una tabla, o al guardar una copia. Tú eliges dónde se guardan y a quién se los das, y llevan los nombres.",
+            "Puedes borrar una persona, un grupo o una lista dentro de la app, o borrarlo todo desde los ajustes de Android o desinstalándola. Al borrar una persona desaparece también de las listas antiguas, aunque «Volver a lo de antes» guarda el estado anterior en el móvil hasta el siguiente cambio grande, y la copia automática, hasta el día siguiente que uses la app. No guardamos una copia, así que no podremos recuperarlos."
+          ]
+        },
+        {
+          "title": "3. Los datos de las personas de tu grupo",
+          "paragraphs": [
+            "Quien usa la app decide qué nombres apunta y para qué. Si lo haces para un centro, un club o un trabajo, son ellos quienes marcan las normas: cuándo se puede llevar la lista en un móvil, cuánto tiempo se guarda y a quién se enseña. Si son menores, pon todavía más cuidado.",
+            "Te pedimos que apuntes lo mínimo: basta con el nombre o un apodo. No escribas apellidos si no hacen falta, ni datos de salud, teléfonos o direcciones. Veltora Studio no ve esos datos y no puede consultarlos, corregirlos ni borrarlos por ti: se hace dentro de la app.",
+            "En Ajustes puedes hacer que la app se abra con la huella, la cara o el PIN del móvil. Esa comprobación la hace Android; la app no recibe tu huella, tu cara ni tu PIN."
+          ]
+        },
+        {
+          "title": "4. Anuncios",
+          "paragraphs": [
+            "La versión gratuita muestra banners de Google AdMob arriba y abajo. No aparecen mientras pasas lista ni mientras escribes. Los anuncios no reciben los nombres ni las listas.",
+            "Para ello, el SDK de anuncios de Google puede recoger y compartir la dirección IP, que puede indicar una ubicación aproximada; identificadores del dispositivo, como el identificador de publicidad; interacciones con la aplicación y con los anuncios; y datos de diagnóstico y rendimiento. Se usan para mostrar y medir anuncios, analizar su funcionamiento, prevenir el fraude y, si lo permites, personalizar la publicidad.",
+            "Con Premium activo, la app no solicita anuncios. Si la instalas en otro móvil, espera unos segundos a que Google Play confirme tu suscripción; si la respuesta tarda más, puede salir algún anuncio hasta que llegue. Esto no borra los datos que Google ya haya recibido."
+          ],
+          "links": [
+            {
+              "label": "Privacidad de Google",
+              "url": "https://policies.google.com/privacy"
+            },
+            {
+              "label": "Cómo usa Google los datos de las aplicaciones que utilizan sus servicios",
+              "url": "https://policies.google.com/technologies/partner-sites"
+            }
+          ]
+        },
+        {
+          "title": "5. Consentimiento",
+          "paragraphs": [
+            "Cuando la ley lo exige, por ejemplo en el Espacio Económico Europeo y el Reino Unido, Google muestra un mensaje para que elijas cómo se usan tus datos en los anuncios. Puedes rechazarlo y seguir usando la app. Rechazar la personalización no significa que desaparezcan todos los anuncios.",
+            "Cuando la opción esté disponible en tu región, puedes cambiar tu elección en Ajustes > Opciones de privacidad de los anuncios, dentro de la app. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android."
+          ]
+        },
+        {
+          "title": "6. Compras",
+          "paragraphs": [
+            "Premium es opcional y quita los anuncios. Es una suscripción semanal o mensual que se renueva sola hasta que la canceles. Puedes cancelarla cuando quieras en Google Play > Pagos y suscripciones > Suscripciones. El pago lo gestiona Google Play, y Veltora Studio no recibe los datos de tu tarjeta. La app consulta a Google Play si tienes la suscripción activa y guarda el resultado en tu dispositivo."
+          ]
+        },
+        {
+          "title": "7. Asistencia",
+          "paragraphs": [
+            "Puedes escribirnos en Ajustes > Asistencia. Se envía tu mensaje, tu correo si lo pones y, para entender el problema, la versión de la app, la versión de Android, el fabricante y el modelo del móvil, su idioma y región, y los errores técnicos que haya detectado la app (qué parte del código falló, sin datos tuyos). No se envían los nombres, los grupos ni las listas. El envío pasa por el servicio FormSubmit (https://formsubmit.co), que nos lo hace llegar por correo. Si eliges añadir capturas, o si el envío directo falla, se abre tu app de correo y tú decides qué envías.",
+            "Si nos escribes, usamos estos datos solo para responderte y arreglar la app. Los conservamos el tiempo necesario para atender la consulta y cumplir las obligaciones que correspondan. Evita enviar contraseñas, datos de pago o capturas en las que se lean nombres."
+          ]
+        },
+        {
+          "title": "8. Base legal y transferencias",
+          "paragraphs": [
+            "El tratamiento publicitario se basa en tu consentimiento cuando la ley lo exige. La compra se tramita para darte lo que has solicitado, y la asistencia se basa en nuestro interés legítimo en atender tu consulta.",
+            "Google puede tratar datos fuera de tu país, con las garantías y los plazos que describe en sus políticas."
+          ]
+        },
+        {
+          "title": "9. Tus derechos",
+          "paragraphs": [
+            "Según tu país, puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento. Escribe a soporte.veltorastudio@gmail.com.",
+            "También puedes reclamar ante tu autoridad de protección de datos. En España es la Agencia Española de Protección de Datos."
+          ],
+          "links": [
+            {
+              "label": "Agencia Española de Protección de Datos",
+              "url": "https://www.aepd.es/"
+            }
+          ]
+        },
+        {
+          "title": "10. Menores",
+          "paragraphs": [
+            "Roll Call Tally está dirigida a personas adultas que llevan un grupo, aunque en ese grupo haya menores. No está pensada para que la usen menores."
+          ]
+        },
+        {
+          "title": "11. Lo que no es",
+          "paragraphs": [
+            "La app es una ayuda personal para contar asistencias. No es un registro oficial, no avisa a las familias y no comparte las listas entre móviles."
+          ]
+        },
+        {
+          "title": "12. Cambios",
+          "paragraphs": [
+            "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+          ]
+        }
+      ]
+    }
   }
 ]
