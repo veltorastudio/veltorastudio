@@ -1940,7 +1940,7 @@
         {
           "title": "Información de esta política",
           "paragraphs": [
-            "Última actualización: 1 de enero de 2027. Aplicación Android: com.veltora.devtestbridge.",
+            "Última actualización: 2 de enero de 2027. Aplicación Android: com.veltora.devtestbridge.",
             "La app la enseña también en inglés, portugués, francés y alemán."
           ]
         },
@@ -1960,6 +1960,7 @@
             "Cuántas apps has terminado. Al marcar una como terminada o quitarla, se borra del servidor. De las terminadas queda el número y una huella que solo sirve para no contar dos veces la misma. A quien la probaba le queda un aviso con el nombre de la app y el tuyo, hasta que lo cierra o 30 días como máximo.",
             "Tus Chispas, tu avatar, tus pausas, tus amigos y las invitaciones de amistad, a quién bloqueas y los vídeos que ves para destacar una app. Sirven para que funcionen esas partes de la app.",
             "Lo que haces en Comunidad: los mensajes que escribes en la Sala, los squads en los que participas, las apps terminadas que decides enseñar en Publicadas y cuántas apps de otras personas abres cada día, para el ranking. Sirven para que la gente se ayude y se encuentre.",
+            "Tu fiabilidad: cuántas pruebas completaste y cuántas dejaste a medias, según los días que abriste cada app. De cada una se guarda solo el resultado y cuándo fue, durante un año. Sirve para que la gente elija con quién intercambiar.",
             "Las denuncias que haces: qué denuncias y el motivo. Sirven para revisar abusos.",
             "El uso de tus apps, solo si activas la cuenta automática. La app lee en tu móvil qué apps se abrieron en los últimos 7 días, se queda solo con las de tu lista y envía a nuestro servidor los días en que las abriste. No envía las demás.",
             "El enlace de invitación desde el que instalaste la app, si fue así. Nos lo da Google Play y sirve para enseñarte esa invitación.",
@@ -1983,7 +1984,7 @@
           "title": "4. Quién los ve",
           "paragraphs": [
             "Quien ha iniciado sesión ve las apps del tablón, tu nombre de usuario, tu avatar, cuántas apps tienes en pruebas y terminadas y tu página web, si la pones. Las páginas web de otras personas se abren en tu navegador; no son nuestras y se rigen por sus propias normas.",
-            "Quien ha iniciado sesión ve también lo que escribes en la Sala, las apps que enseñas en Publicadas y, solo si lo permites, qué apps pruebas, en qué squads estás y tu puesto en el ranking. Puedes cambiarlo en Ajustes. El dueño de un squad y quienes están en él ven tu nombre de usuario en todo caso.",
+            "Quien ha iniciado sesión ve también lo que escribes en la Sala, las apps que enseñas en Publicadas y, solo si lo permites, qué apps pruebas, en qué squads estás, tu puesto en el ranking y cuántas pruebas completas. Puedes cambiarlo en Ajustes. El dueño de un squad y quienes están en él ven tu nombre de usuario en todo caso.",
             "Quien abre un enlace de invitación tuyo ve el nombre de la app y tu nombre de usuario, aunque no tenga cuenta.",
             "Quien se hace tester de tu app, y quien tiene una app que tú pruebas, ve además tus días, tus notas, si tienes su app en el móvil y qué versión, y lo que cuentas de tus versiones nuevas. Quien se hace tester de tu app ve también sus enlaces de grupo y de prueba; puede hacerlo cualquiera que haya iniciado sesión.",
             "Google, que muestra los anuncios y nos presta el correo de Asistencia.",
