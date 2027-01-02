@@ -10,6 +10,8 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 STUDIO = json.loads((ROOT / 'data/studio.json').read_text(encoding='utf-8'))
 CATALOG = json.loads((ROOT / 'data/catalog.json').read_text(encoding='utf-8'))
+# Con "only_policies" solo se publican sus políticas: ni ficha, ni portada, ni listados.
+LISTED = [item for item in CATALOG if not item.get('only_policies')]
 BASE = STUDIO['base_path']
 PUBLIC = STUDIO['site_url']
 MAIL = STUDIO['email']
@@ -147,13 +149,15 @@ def validate():
                 assert section['title'].strip() and section['paragraphs'], f'{key}: sección incompleta'
                 for link in section.get('links', []):
                     assert link['label'].strip() and (is_https_url(link['url']) or link['url'].startswith(f'mailto:{MAIL}?')), link['url']
+        if item.get('only_policies'):
+            continue
         for name in [item['cover'], item.get('thumb', item['cover'])] + [shot['file'] for shot in item.get('screenshots', [])]:
             assert Path(name).name == name and (ROOT / 'assets' / name).is_file(), name
 
 
 def home():
     game = next(item for item in CATALOG if item['slug'] == STUDIO['featured_product'])
-    upcoming = [item for item in CATALOG if not item.get('store_url')]
+    upcoming = [item for item in LISTED if not item.get('store_url')]
     upcoming_html = f'''<section class="section" aria-labelledby="upcoming-title"><div class="section-top"><h2 id="upcoming-title">Próximamente</h2></div>{mini_grid(upcoming)}</section>''' if upcoming else ''
     body = f'''<div class="wrap"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><div class="eyebrow">INDEPENDIENTE POR NATURALEZA</div><h1 id="hero-title">CREAMOS<br>TU PRÓXIMO<br><span class="neon">UNIVERSO.</span></h1><p class="lead">Juegos que ponen a prueba tu ingenio. Aplicaciones que simplifican tu día. Una misma forma de crear: Veltora Studio.</p><div class="actions">{button(BASE+'juegos/', 'EXPLORAR JUEGOS', True)}{button(BASE+'aplicaciones/', 'VER APLICACIONES')}</div><div class="subline"><span>JUEGOS + APPS</span><i aria-hidden="true"></i><span>ANDROID</span><i aria-hidden="true"></i><span>IDEAS PROPIAS</span></div></div><div class="hero-art"><img src="{BASE}assets/portal.svg" width="700" height="660" alt="Símbolo V de Veltora en un portal tecnológico con órbitas y fichas de números"><div class="hud" aria-hidden="true">VELTORA / CREATIVE ZONE<strong>PLAY. DISCOVER. EVOLVE.</strong></div><a class="hero-pick" href="{product_url(game)}"><img src="{BASE}assets/{game['cover']}" width="50" height="50" alt=""><div><small>{e(game['status'].upper())}</small><strong>{e(game['name'])}</strong></div><span class="pick-arrow" aria-hidden="true">↗</span></a></div></section>
 <div class="routes"><a class="route" href="{BASE}juegos/"><span class="route-code">01 /</span><div><h2>JUEGOS</h2><p>Tu próximo reto empieza aquí.</p></div><span class="arrow" aria-hidden="true">↗</span></a><a class="route" href="{BASE}aplicaciones/"><span class="route-code">02 /</span><div><h2>APLICACIONES</h2><p>Ideas útiles. Menos complicaciones.</p></div><span class="arrow" aria-hidden="true">↗</span></a></div>
@@ -175,7 +179,7 @@ def home():
 
 
 def catalog(category, title, heading, intro):
-    entries = [item for item in CATALOG if item['category'] == category]
+    entries = [item for item in LISTED if item['category'] == category]
     if entries:
         singular = 'juego' if category == 'juegos' else 'aplicación'
         plural = 'juegos' if category == 'juegos' else 'aplicaciones'
@@ -231,13 +235,16 @@ def product(item):
 def policy_page(item, key, sections):
     slug, label = POLICIES[key]
     title = f'{label} de {item["name"]}'
-    body = crumb(label, (product_path(item), item['name'])) + f'''<div class="wrap"><section class="page-intro"><div class="eyebrow">{e(item['name'])}</div><h1>{e(label)}</h1></section><article class="prose">'''
+    only = item.get('only_policies')
+    parent = (item['category'] + '/', item['category'].capitalize()) if only else (product_path(item), item['name'])
+    body = crumb(label, parent) + f'''<div class="wrap"><section class="page-intro"><div class="eyebrow">{e(item['name'])}</div><h1>{e(label)}</h1></section><article class="prose">'''
     for section in sections:
         body += f'<h2>{e(section["title"])}</h2>'
         body += ''.join(f'<p>{e(paragraph)}</p>' for paragraph in section['paragraphs'])
         body += ''.join(f'<p><a href="{e(link["url"])}">{e(link["label"])}</a></p>'
                         for link in section.get('links', []))
-    body += f'<div class="actions">{button(product_url(item) + "#soporte", "VOLVER AL SOPORTE DE " + item["name"].upper())}</div></article></div>'
+    back = button(mail(item['support_subject']), 'ESCRIBIR A SOPORTE') if only else button(product_url(item) + "#soporte", "VOLVER AL SOPORTE DE " + item["name"].upper())
+    body += f'<div class="actions">{back}</div></article></div>'
     return page(product_path(item) + slug + '/index.html', title, title + ' · Veltora Studio', body, item['category'])
 
 
@@ -245,7 +252,7 @@ def contact():
     product_cards = ''.join(
         f'<article class="contact-card"><div class="section-id">{e(item["category"].upper())} / {e(item["platform"])}</div>'
         f'<h2><a href="{product_url(item)}">{e(item["name"])}</a></h2>{resource_list(item)}</article>'
-        for item in CATALOG
+        for item in LISTED
     )
     body = crumb('Contacto y soporte') + f'''<div class="wrap"><section class="page-intro"><div class="eyebrow">VELTORA STUDIO</div><h1>SOPORTE Y<br>POLÍTICAS.</h1><p class="lead">Elige un juego o una aplicación para encontrar su ayuda, sus opciones de privacidad y la información sobre compras cuando corresponda.</p></section><section class="contact-grid" aria-label="Soporte y políticas por producto">{product_cards}<article class="contact-card"><div class="section-id">EL ESTUDIO</div><h2>Contacto general</h2><p>Para consultas sobre Veltora Studio y sus próximos lanzamientos.</p><div class="actions">{button(mail('Consulta para Veltora Studio'), 'ESCRIBIR AL ESTUDIO', True)}</div><a class="contact-email" href="mailto:{MAIL}">{MAIL}</a></article></section></div>'''
     return page('contacto/index.html', 'Soporte y políticas', 'Soporte, privacidad, suscripciones y condiciones de los juegos y aplicaciones de Veltora Studio.', body, 'contacto')
@@ -261,7 +268,7 @@ def privacy():
                '<a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">'
                'declaración de privacidad</a>.</p>')
     policy_links = ''
-    for item in CATALOG:
+    for item in LISTED:
         links = ' · '.join(f'<a href="{e(url)}">{e(POLICIES[key][1].lower())}</a>'
                            for key in ('privacy', 'deletion') if (url := policy_url(item, key)))
         policy_links += f'<p><strong>{e(item["name"])}</strong>: {links}.</p>'
@@ -279,7 +286,8 @@ def main():
         privacy(),
     ]
     for item in CATALOG:
-        urls.append(product(item))
+        if not item.get('only_policies'):
+            urls.append(product(item))
         for key, sections in item.get('documents', {}).items():
             urls.append(policy_page(item, key, sections))
     page('404.html', 'Página no encontrada', 'Vuelve a explorar los juegos y aplicaciones de Veltora Studio.', f'<div class="wrap"><section class="page-intro"><div class="eyebrow">ERROR / 404</div><h1>ESTA RUTA<br>NO ESTÁ EN EL MAPA.</h1><p class="lead">Vuelve al inicio para descubrir nuestros juegos y aplicaciones.</p><div class="actions">{button(BASE, "VOLVER AL INICIO", True)}</div></section></div>')
