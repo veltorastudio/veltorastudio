@@ -146,7 +146,7 @@ def validate():
             for section in sections:
                 assert section['title'].strip() and section['paragraphs'], f'{key}: sección incompleta'
                 for link in section.get('links', []):
-                    assert link['label'].strip() and is_https_url(link['url']), link['url']
+                    assert link['label'].strip() and (is_https_url(link['url']) or link['url'].startswith(f'mailto:{MAIL}?')), link['url']
         for name in [item['cover'], item.get('thumb', item['cover'])] + [shot['file'] for shot in item.get('screenshots', [])]:
             assert Path(name).name == name and (ROOT / 'assets' / name).is_file(), name
 
